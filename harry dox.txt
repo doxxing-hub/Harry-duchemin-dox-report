@@ -1,0 +1,651 @@
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⡀⣤⢤⡤⣤⠤⣔⡲⡔⢦⣒⠦⡤⢄⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣠⣶⢻⢥⣛⡜⢮⣼⢲⣙⢦⢳⡹⢲⡍⣞⡱⢫⡜⣝⡢⢤⣀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣠⣶⣿⡿⢣⣿⢾⡱⢮⣽⢧⢣⢏⣾⢣⡝⣣⠞⣥⢏⣳⢚⣬⠳⣍⠶⣩⠦⡄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣠⣾⡿⣫⣾⣽⣿⠟⡦⢽⣾⣏⢮⡓⢮⢞⡗⣮⢱⡛⢦⣋⣖⢫⠖⡽⢬⡓⢧⡛⡼⣡⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⡀⠁⠀⠈⡐⠈⠀⠀⠀⠀⠀⢀⣼⣿⡿⣱⣿⣿⣿⢏⡞⣭⣿⣿⢚⢦⣋⠗⣮⣿⣜⡣⣝⢣⡳⢬⡳⣋⢾⡥⢫⠧⣝⢲⢣⡝⣄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠂⠀⢠⠀⠀⠀⠃⠀⠈⠀⠀⠀⢠⣿⣿⡿⣱⡿⣿⣿⡟⡼⣘⣾⣿⣯⡙⣶⡏⡞⢦⠽⣧⣓⢎⡧⣝⢣⡳⠽⣞⢯⢣⣛⡬⣓⢯⡜⡜⣆⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡆⠀⠀⠀⠀⢠⣿⣿⣿⣳⣿⣿⣎⡻⣸⡱⢻⡟⠁⡧⡝⡏⣷⣙⢮⣙⣿⣎⡷⢞⡬⢧⣙⢧⣋⢿⣷⡘⠶⣍⠾⣝⡼⡸⠄⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⢀⡄⠀⠀⡄⠀⠀⠀⠀⠀⠀⠁⠀⣾⣿⣿⣷⣿⣿⣿⣿⢣⢎⡺⠋⠀⠇⡷⣙⢃⢺⡱⢎⡞⡼⣧⣳⠈⢺⡱⢎⡶⣩⠶⣹⡭⣛⢬⡛⣼⠶⣹⢹⡀⠀⠀⠀⠀⠀⠀⠀
+⢀⠂⠀⠀⠀⠀⠠⠀⠀⠀⡀⠀⠀⠘⣰⣿⣿⢿⣿⣿⠻⣿⡟⡜⢮⠋⠀⠀⠈⡷⣹⠀⢀⢏⠷⣸⡱⢿⣏⡀⠀⠹⣇⡞⣥⢛⡴⣏⠳⣎⡵⢎⣷⢣⢧⢣
+⠀⠀⠀⠁⠀⠀⢃⠀⠀⠀⡇⠀⠀⠀⢹⣿⣿⣿⣿⣿⣷⣄⡙⠭⡇⠀⠁⠄⠀⢱⣹⠀⠀⠨⣯⠵⣩⢛⣯⡇⠀⠀⠙⢜⠶⣩⠶⣩⢗⡣⢞⣱⢚⡧⡞⣭⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⡃⠀⠀⡤⠀⠀⠀⢇⠀⠀⠀⠈⣿⣿⣿⣷⣿⣿⣿⠜⡕⠀⠀⠀⠀⠀⠂⣿⡀⠀⠀⠀⠻⡥⣋⢿⡅⢠⠠⠂⠈⢛⠦⣏⠵⣪⠝⣮⣱⢋⣷⣙⠖⣆⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⡇⠀⠀⠸⠂⠀⠀⠉⠀⠀⠀⠀⢼⣿⣿⣾⣿⣿⣿⡞⡇⠀⠀⢀⣀⣤⣄⠸⡌⠀⠀⠀⠀⠘⢭⢖⣇⠀⣀⣠⣀⡈⠳⣎⢻⡥⣛⣼⡣⢏⣼⣹⡞⣱⣄⠀⠀⠀⠀⠀
+⠀⠀⠐⠰⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⠸⣿⣿⣿⣿⣿⣷⡿⠀⢠⣾⠟⢋⣭⣟⣆⠁⠀⠀⠀⠀⠀⠀⠙⢼⢰⣟⣯⣛⠻⢷⣽⣙⡶⢣⣾⣏⠳⣼⡇⣟⡴⢫⢦
+      France     ⠀⠁⠀⠉⠿⠿⢿⣿⣻⣿⡇ ⢠⣿⣽⣤⣦⠀⠀⠀⠀⠀⠀⠀⠀ ⢸⣿⣿⣧⣧⠈⣿⠙⣽⢣⣿⣿⡳⣜⠯⣵⢺⡟⠚⢵⢠⡀⠀
+⠀⠀⠀⠀⠀⠀⠀⢀⠠⠀⠀⠀⠀⠃⢀⠀⠀⠀⠀⢹⣿⣿⣷⠀⠘⠅⢸⣿⣿⢿⣿⠀⠀⠀⠀⠀⠀⠀⠀⠀⢺⣿⣿⣿⡿⠀⠏⠰⣹⢾⡟⢿⣿⣎⡟⡼⣇⢿⠀⠀⠀⠉⠉
+⠀⠀⠀⠀⡀⠄⠀⠀⠀⠀⠀⡀⢀⢀⠐⠀⠀⠀⠀⣼⡿⣸⢻⣧⠀⠀⠂⡣⣦⠾⠇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠾⠴⠾⠁⠀⠀⠀⡝⣾⢭⢻⣿⡜⣣⣝⡷⣊⡇⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠐⠀⠐⠁⠰⠀⠀⠀⢀⣿⡱⢣⢏⡞⣣⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡟⡧⢎⡳⣿⠼⡱⢎⡷⣩⢶⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠠⠀⠀⠀⠀⠀⠀⠀⠀⢸⣷⢭⡓⡞⡼⣕⠇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡟⣗⡫⣕⣻⢭⠳⣭⣿⣱⢺⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠁⠀⠀⠀⠀⠀⠀⠀⠀⣸⣿⣷⣯⣼⣵⢎⢷⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢠⣵⣿⣇⡗⣎⢾⣍⠳⣖⣿⡧⢻⠀⠀⠀⠀
+⠀⢢⠀⠀⠀⠀⠀⠀⢠⠀⠀⠀⠀⠀⠀⠀⠀⢰⣿⣿⣿⣿⣿⣿⣿⣷⣞⣢⠀⠀⠀⠀⠀⠀⠔⠀⠐⠀⠀⠀⠀⠀⠀⠀⠀⢠⣾⣿⣿⡗⡼⣊⢶⢪⢽⣞⣿⣓⣻⠀⠀⠀⠀
+⠀⠀⠣⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠐⣹⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣴⣿⣿⣟⣿⣱⠳⣍⢮⡓⢾⣿⡿⣒⠇⠀⠀⠀⠀
+⠀⠀⢠⣆⠀⠀⠀⠀⠀⠀⠀⢀⡀⢀⠀⠔⠁⣽⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣟⣀⢄⠀⠀⠀⠀⠀⠀⠀⠀⢀⢀⣴⣶⣿⣿⡿⣿⣿⣿⢔⡻⣜⢲⡙⢾⠟⢧⣹⠀⠀⠀⠀⠀
+⠀⠀⠸⣿⡇⠤⠭⠀⠀⠁⠉⠁⠀⠀⠀⢀⣼⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣮⠒⢁⠀⠄⠀⢠⠐⠀⠀⢿⣿⣿⢿⡿⠁⣿⣿⣏⠮⣕⢎⢧⡻⡏⠀⢮⠁⠀⠀⠀⠀⠀
+⠀⠀⠀⢹⣿⡀⠐⡀⠀⠀⠀⠀⠀⠀⣠⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣧⡀⠐⠤⠀⠁⠀⠀⠱⠈⣿⣿⡟⠁⠀⣹⣿⢥⡛⡜⣎⢾⢳⠀⠀⠁⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⣿⣿⠀⠣⠀⠀⠀⠀⢀⣴⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣧⠀⠀⠀⠀⣈⠔⠀⢠⣿⣿⣿⣦⠀⣿⡟⢦⣹⠕⠁⣸⠃⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⢹⣿⡀⠀⠈⠠⢀⢀⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣧⠀⣠⣆⠥⡀⠀⢸⣿⣿⣿⣿⣿⣤⠛⠊⠀⠀⠀⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⣿⣷⡀⠀⠀⢀⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣆⠏⡖⡡⢯⡢⡌⣿⣿⣿⣿⣿⣿⣷⣄⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠘⣿⣿⣶⣴⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠇⡼⡁⣿⡄⣷⡹⣿⣿⣿⣿⣿⣿⣿⣿⣿⣶⣄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠻⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠐⣻⠐⣿⣿⡌⢷⡘⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠻⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⢨⡇⠎⡿⡿⣗⢨⢁⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡷⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠈⠙⠿⠿⠿⠿⠿⠿⠻⠟⠿⠟⠿⠟⠿⠿⠻⠿⠟⠿⠿⠻⠿⠟⠿⠿⠇⠘⠤⠇⠏⠜⠆⠣⠿⠻⠟⠿⠻⠟⠿⠻⠟⠿⠇
+
+
+
+Reason:
+Cheated on 6-7 different girls all at around the same year or so, feel bad for them so i decided to dox the nigga who thought it'd be funny
+╔═══╦═══════════════════════╦═══╦════════════════════════════════════════╦═════╗
+║░░░║  PERSONAL INFORMATION ║ + ║░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░║ ITA ║  
+╚═══╩═══════════════════════╩═══╩════════════════════════════════════════╩═════╝
+Name .......... Harry Duchemin
+Known as ...... Hiro/Hiroytt_/hiro/harry
+D.O.B. ........ October 23 2009 (verified)
+Age ........... 16
+Gender ........ Male
+Race .......... White
+Ethnicity ..... French
+
+PC Username ... hirog
+
+Email Addresses WITH URL:
+
+URL: android://-sTz3mq6nMTrNUZ1Lv7T9ZJxfSH6mfeLpRDjtp0FPL8r9R39fQB_HSZtb0hhYp7IWk5Mip6TGrdkEbrtzP--9w==@com.gaijingames.wtm/, Email: harry.duchemindelorge@gmail.com
+URL: android://-tGAdxjvn97BvIR7e9Ybsl_07x2pH2jzWqwhBdks7Lcfq_i5j3_Se7_sUHMnBuI3YOoBy8GPKKxyMHDFM1_UQQ==@com.life360.android.safetymapd/, Email: 07 52 02 40 61
+URL: android://-tGAdxjvn97BvIR7e9Ybsl_07x2pH2jzWqwhBdks7Lcfq_i5j3_Se7_sUHMnBuI3YOoBy8GPKKxyMHDFM1_UQQ==@com.life360.android.safetymapd/, Email: 7 52 02 40 61
+URL: android://2R1hK5PXsPS_HlCUruziHg7S3pZ38Wn8pyosz3C34CGjMuQqNPmloYDa6QJjjTrPLL3tglWg_4MCakxOnT4zlg==@com.supercell.brawlstars/, Email: harry.duchemindelorge@gmail.com
+URL: android://47sqH1qEyjrAcj2FQUUPF61XgATkyACO2snkTDz7RZ3THGKlRZ6L78Lu02Vgi6N4N-NbC2GYrMWLxlTNEe0vAQ==@com.zhiliaoapp.musically/, Email: ._c.h.e.n.i.l.l.e
+URL: android://47sqH1qEyjrAcj2FQUUPF61XgATkyACO2snkTDz7RZ3THGKlRZ6L78Lu02Vgi6N4N-NbC2GYrMWLxlTNEe0vAQ==@com.zhiliaoapp.musically/, Email: harry.duchemindelorge@gmail.com
+URL: android://47sqH1qEyjrAcj2FQUUPF61XgATkyACO2snkTDz7RZ3THGKlRZ6L78Lu02Vgi6N4N-NbC2GYrMWLxlTNEe0vAQ==@com.zhiliaoapp.musically/, Email: harryduchemin@gmail.com
+URL: android://5JuATx5BvZqX6IJ3-ZooygXbCHOMZBhU68Hr_mLoThbZLkzy_kbTBBYPkrhJdT4MEL7lyEpw6Wp4ekRmtCDcYQ==@com.brianmason101.waifu.maker/, Email: harry.duchemindelorge@gmail.com 
+URL: android://83j6EDq7mYdkwGVn7MinulZhK4HjNBbyqRAHouGMmq5-FQHQ8KtLL0mTQvgNaArSvyysNREZAgWDuYAU43TOMg==@com.naver.linewebtoon/, Email: harry.duchemindelorge@gmail.com
+URL: android://BnX9M66KmaqmzgqWgQxmbrJB_wO0ST53-DUZCnxDdLwf4JAsUtM2kKGudjeBclJFUquAP2JTpypk9qobA6PGMA==@com.discord/, Email: harry.duchemindelorge@gmail.com
+URL: android://C0Zdgo7PQvGmzsmX-5U9rWtv2zYZOULUoylwU-1CpOJ_o9ESiWOlCDo6w0MSmRpNnodyoCJT2bpNRrOyjXUN9g==@com.sonymobile.wifi/, Email: Hello :)
+URL: android://Jzj5T2E45Hb33D-lk-EHZVCrb7a064dEicTwrTYQYGXO99JqE2YERhbMP1qLogwJiy87OsBzC09Gk094Z-U_hg==@com.netflix.mediaclient/, Email: deborahcall31@gmail.com
+URL: android://LMpmvHe9YfUMdpJCbmLQJIM82wPcZ_-s39UYTrBZbD7VrL9xtT2nxecSpDYDyeQvs8q522dlMtlpqQfnr7xA_g==@com.ss.android.ugc.tiktok.lite/, Email: harry.duchemindelorge@gmail.com
+URL: android://LMpmvHe9YfUMdpJCbmLQJIM82wPcZ_-s39UYTrBZbD7VrL9xtT2nxecSpDYDyeQvs8q522dlMtlpqQfnr7xA_g==@com.ss.android.ugc.tiktok.lite/, Email: harryduchemin@gmail.com
+URL: android://N3-rKwKLL_SsP9J7uETAcezN9VeVTYmc4tJcju5SgvS5-C0V8vL7qp1nzfL2G-lWuh2I_PXRQLGWmj0oyrc4CQ==@warframe.market/, Email: harry.duchemindelorge@gmail.com
+URL: android://RGlUtI9NY0ps7eW1mdYoROkaZ3iIqThRr1OIJOwe5lqdRX93aUt2TxUUz13PLlTFN5B1C0mMDPyM4BsBic8Fmg==@com.roblox.client/, Email: Harry_lebest22
+URL: android://RGlUtI9NY0ps7eW1mdYoROkaZ3iIqThRr1OIJOwe5lqdRX93aUt2TxUUz13PLlTFN5B1C0mMDPyM4BsBic8Fmg==@com.roblox.client/, Email: PresentateurBFM
+URL: android://RGlUtI9NY0ps7eW1mdYoROkaZ3iIqThRr1OIJOwe5lqdRX93aUt2TxUUz13PLlTFN5B1C0mMDPyM4BsBic8Fmg==@com.roblox.client/, Email: gachasolitudestudio
+URL: android://RGlUtI9NY0ps7eW1mdYoROkaZ3iIqThRr1OIJOwe5lqdRX93aUt2TxUUz13PLlTFN5B1C0mMDPyM4BsBic8Fmg==@com.roblox.client/, Email: harry.duchemindelorge@gmail.com
+URL: android://WDH5jNIMfj4KoULzdweYcn15vRScXHt5t6WQjirwUgqdxp-n39ZLM6vPGQdQY1AE6TkoteLQoS6ufCl-L4MAcw==@ltd.love8.couples.relationship/, Email: harry.duchemindelorge@gmail.com
+URL: android://WXJN2HboBtYW4lN7TZdqplqOlmCzyKjSPdKmg2m9UPCps_xBcRYDzbdoiHpj0hrpzRbfwqTx119YiLzLt2iVYQ==@com.digidust.elokence.akinator.freemium/, Email: harry.duchemindelorge@gmail.com
+URL: android://dKranQB7c5H2WKHJF5rygyRh5-vrf7ZVODNX_XoJgJ5YncxgwK7vbH1kZrYCLmv68MEawe5nFA-sfKQk9mrbFQ==@tv.twitch.android.app/, Email: Chennilleee
+URL: android://dSkluGyfSZ1cAsl_Cp3B5pwyusRY6_w8kibEPZyqgGhs6AxANjhqgAh8lfdXd3_KDkpfSS34H7OyM1K9x1Pq8A==@com.bogs.app/, Email: harry.duchemindelorge@gmail.com
+URL: android://dt3XJelYlH4HPEfTypIsX7jF6j6Q3j-kUoFxIUVMzEpXh4HD7qSrzth0LZkqnSa5yOhZDZpQ9Lmery_mPJDcAA==@gg.gamerlink.gamerlink/, Email: harry.duchemindelorge@gmail.com
+URL: android://frSZ5p4sSQrRW6PKBa4DryFmgFaLh-gFv6Rc8NPBD_rWGR7NQMyMrogY9vjGU-05DRSlSh7Fy8tb7hQjBkE7YQ==@com.einnovation.temu/, Email: harry.duchemindelorge@gmail.com
+URL: android://kCyQDzpaoAX2gs-1zdGPKNAeICb8LzRFOxa4NCq0jO8c8d_NFS_q-Y35bU3Nq3GmFV2lLurmNvIZa6YPYZwmWg==@com.pinterest/, Email: harry.duchemindelorge@gmail.com
+URL: android://qbMQCZh-CU_SBn04UFat_bLMSicoFKWYI0MzXmOdBklD5gJcvH42kD8GXA5lvZmtq1ON0Dd8FAT6SLUIlwNUqA==@com.instagram.android/, Email: 752024061
+URL: android://rF2BMtDX6N5uymxwf2Syvpr7kW1gTUHhATVyF8dhrmRE8mvmWQ1KwSOvcxAEnpM52kL_VrS3omH3kq-I6N6SRQ==@com.paypal.android.p2pmobile/, Email: harry.duchemindelorge@gmail.com
+URL: android://rx1M7HNclOtlTbka8IqBM_RA-PPzS-htzHtHBJQcOM2oNQSOsZxZF1j1MPteckITXrJ7xKh6mEC2HmKZpBwBrg==@com.snapchat.android/, Email: harry.duchemindelorge@gmail.com
+URL: android://rx1M7HNclOtlTbka8IqBM_RA-PPzS-htzHtHBJQcOM2oNQSOsZxZF1j1MPteckITXrJ7xKh6mEC2HmKZpBwBrg==@com.snapchat.android/, Email: harry_id9
+URL: android://zQxb6hXv1MJiC1Yyotdhi8HP-y7fwPcOLwPOWTwWKpP2VXcbsuIiI4iJ1KV0Dz3LzVsUuKJmYCBIUAxnsPB9FA==@com.facebook.katana/, Email: 0687632176
+URL: https://account.hoyoverse.com/, Email: harry.duchemindelorge@gmail.com
+URL: https://account.hoyoverse.com/login-platform/mobile.html, Email: harryduchemin@gmail.com
+URL: https://account.proton.me/mail/signup, Email: hiroytt
+URL: https://accounts.google.com/, Email: harryduchemin@gmail.com
+URL: https://accounts.google.com/, Email: harryi.607080
+URL: https://accounts.google.com/, Email: hirogx
+URL: https://accounts.nintendo.com/federation/register, Email: harry.duchemindelorge@gmail.com
+URL: https://accounts.snapchat.com/accounts/v2/password, Email: harry.duchemindeloreg@gmail.com
+URL: https://accounts.snapchat.com/accounts/v2/password, Email: harry_uwu85
+URL: https://accounts.spotify.com/fr/login, Email: harry.duchemindelorge@gmail.com 
+URL: https://accounts.spotify.com/fr/password-reset/complete, Email: harry.duchemindelorge@gmail.com
+URL: https://alderongames.com/register, Email: harry.duchemindelorge@gmail.com
+URL: https://app.profexpress.com/connexion-compte, Email: harry2310
+URL: https://aternos.org/signup/, Email: MoiMohamade
+URL: https://auth0.openai.com/u/signup/password, Email: harry.duchemindelorge@gmail.com
+URL: https://discord.com/channels/922169724614352947/938439243821359105, Email: harry.duchemindelorge@gmail.com
+URL: https://discord.com/invite/WHnG5dTgBM/login, Email: SniperNova_-
+URL: https://easysysteme.fr/vues/login, Email: HARRY.DUCHEMIN845
+URL: https://educonnect.education.gouv.fr/, Email: h.duchemin13
+URL: https://eleve.codesrousseau.fr/vues/acces_eleve/login, Email: HARRY.DUCHEMIN845
+URL: https://eu.battle.net/login/fr/, Email: harry.duchemindelorge@gmail.com
+URL: https://fortnite.gg/account, Email: harry.duchemindelorge@gmail.com
+URL: https://forum.plutonium.pw/register, Email: SniperNova
+URL: https://github.com/login, Email: harry.duchemindelorge@gmail.com
+URL: https://gomovies.gg/country/FR, Email: Hiro
+URL: https://itch.io/register, Email: SniperNova
+URL: https://kick.com/, Email: SniperNova
+URL: https://login.live.com/, Email: harryduchemin@gmail.com
+URL: https://login.live.com/login.srf, Email: harry.duchemindelorge@gmail.com
+URL: https://logon.mcafee.com/home/login, Email: gilberte.meney@wanadoo.fr
+URL: https://m.facebook.com/login.php, Email: 0752024061
+URL: https://m.flirt.com/aff.php, Email: Le Rheu, 35650
+URL: https://m.onsekiffe.com/aff.php, Email: LaCouille@gmail.com
+URL: https://m.shein.com/fr/, Email: Oppioppi11!!
+URL: https://m.shein.com/fr/, Email: harry.duchemindelorge@gmail.com
+URL: https://my.account.sony.com/, Email: harry.duchemindelorge@gmail.com
+URL: https://my.account.sony.com/sonyacct/signin/, Email: harry.duchemindelorge@gmail.com
+URL: https://order.cdiscount.com/Phone/OrderProcessCustomer.mvc/SendForgottenPassword, Email: harry.duchemindelorge@gmail.com
+URL: https://osu.ppy.sh/, Email: Hiroytt
+URL: https://osu.ppy.sh/users/create, Email: SniperNova
+URL: https://overlay.cdn.ubisoft.com/, Email: harry.duchemindelorge@gmail.com
+URL: https://play.pokemonshowdown.com/, Email: Blade_131
+URL: https://play.pokemonshowdown.com/, Email: LeProDeMinecraft
+URL: https://service.mcafee.com/, Email: gilberte.meney@wanadoo.fr
+URL: https://steamcommunity.com/openid/loginform/, Email: raptorfou_2547
+URL: https://store.steampowered.com/join/completesignup, Email: Salut_1234567890
+URL: https://store.steampowered.com/login/, Email: raptorfou_2547
+URL: https://toomics.com/fr, Email: harry.duchemindelorge@gmail.com
+URL: https://toomics.com/fr/webtoon/episode/toon/5805, Email: LaCouille@gmail.com
+URL: https://twitter.com/, Email: HarryRaptor1
+URL: https://warframe.market/auth/signin, Email: harry.duchemindelorge@gmail.com
+URL: https://wolfy.fr/auth/register, Email: harry.duchemindelorge@gmail.com
+URL: https://wolfy.net/auth/register, Email: harryduchemin@gmail.com
+URL: https://www.amazon.com/, Email: deborahcall31@gmail.com
+URL: https://www.binance.us/, Email: harry.duchemindelorge@gmail.com
+URL: https://www.ecoledirecte.com/login, Email: Harry.008
+URL: https://www.epicgames.com/id/register/epic, Email: harry.duchemindelorge@gmail.com
+URL: https://www.exitlag.com/lp/discord, Email: harry.duchemindelorge@gmail.com
+URL: https://www.instagram.com/accounts/emailsignup/, Email: Le_gens_humain
+URL: https://www.instant-gaming.com/fr/, Email: harry.duchemindelorge@gmail.com
+URL: https://www.minecraft-schematics.com/register/, Email: harry.duchemindelorge@gmail.com
+URL: https://www.plitch.com/fr/registercomplete, Email: Harry_RAPTOR
+URL: https://www.poulpeo.com/login.htm, Email: harry.duchemindelorge@gmail.com
+URL: https://www.roblox.com/, Email: SniperNova_3
+URL: https://www.roblox.com/Login, Email: gachasolitudestudio
+URL: https://www.roblox.com/home, Email: 0752024061
+URL: https://www.tiktok.com/login/phone-or-email/email, Email: harry.duchemindelorge@gmail.com 
+URL: https://www.twitch.tv/, Email: HarryRaptor
+URL: https://www.twitch.tv/, Email: MeLeBg
+URL: https://www.twitch.tv/login, Email: Chennilleee
+
+
+SECOND BROWSER EMAIL AND URL INFO:
+
+URL: https://accounts.bistudio.com/auth/, Email: harry.duchemindelorge@gmail.com
+URL: https://accounts.bistudio.com/auth/register, Email: Harry_-Raptor
+URL: https://accounts.google.com/v3/signin/challenge/pwd, Email: harry.duchemindelorge@gmail.com
+URL: https://fpvsim.com/signup, Email: harry.duchemindelorge@gmail.com
+URL: https://my.account.sony.com/sonyacct/signin/, Email: harry.duchemindelorge@gmail.com
+URL: https://www.digitalcombatsimulator.com/en/auth/, Email: Harry
+URL: https://www.roblox.com/fr/Login, Email: harry.duchemindelorge@gmail.com
+
+
+Phone Number(s) .... +33752024061
+
+IP Address .........  86.215.150.70
+
+IP Information:
+{
+  "type": "IPv4",
+  "continent": "Europe",
+  "continent_code": "EU",
+  "country": "France",
+  "country_code": "FR",
+  "region": "Brittany",
+  "region_code": "E",
+  "city": "Sens-de-Bretagne",
+  "latitude": 48.33296,
+  "longitude": -1.535713,
+  "is_eu": true,
+  "postal": "35490",
+  "calling_code": "33",
+  "capital": "Paris",
+  "borders": "AD,BE,CH,DE,ES,IT,LU,MC",
+  "flag": {
+    "emoji": "🇫🇷",
+    "emoji_unicode": "U+1F1EB U+1F1F7"
+  },
+  "connection": {
+    "asn": 3215,
+    "org": "POP REN",
+    "isp": "Orange S.A.",
+    "domain": "orange.fr"
+  },
+  "timezone": {
+    "id": "Europe/Paris",
+    "abbr": "CET",
+    "is_dst": false,
+    "offset": 3600,
+    "utc": "+01:00",
+    "current_time": "2025-12-01T19:35:52+01:00"
+  }
+}
+
+
+Location ....... https://www.google.com/maps/place/48%C2%B042'58.5%22N+1%C2%B020'41.2%22W/@48.71625,-1.3473581,694m/data=!3m2!1e3!4b1!4m4!3m3!8m2!3d48.71625!4d-1.3447778?entry=ttu&g_ep=EgoyMDI1MTEyMy4xIKXMDSoASAFQAw%3D%3D
+
+
+╔═══╦═══════════════════════╦═══╦════════════════════════════════════════╦═════╗
+║░░░║       SOCIALS         ║ + ║░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░║ ITA ║  
+╚═══╩═══════════════════════╩═══╩════════════════════════════════════════╩═════╝
+Discord ............. hiroytt_ | User ID: 1190331903979556994 | Created: 2023/12/29 - 16:34 UTC (17:34 in France)
+Roblox .............. https://www.roblox.com/users/2308119880/profile | Created 18/01/2021
+Epic Games .......... Hiro_.-
+Github .............. Hiroytt
+League of Legends ... PresentateurBFM#2310
+PayPal .............. Harry Duchemin
+Playstation ......... LuneDeFeu_
+Riot Games .......... PresentateurBFM#2310
+Spotify ............. Harry Ew
+Steam ............... Hiroytt
+TikTok .............. hiro___________
+YouTube ............. Hiro_.--_
+
+LOGIN INFORMATION:
+(these were his previous passwords)
+
+~Discord:~
+Username - hiroytt_ | Display: ヒロ
+Password - Oppioppi11!!
+
+CURRENT DISCORD TOKEN:
+(might be changed after posting this)
+MTE5MDMzMTkwMzk3OTU1Njk5NA.G5V5QA.4fDKfyHPUTZ8sJof8tkKXrs0AEMZxR16TwHJMw
+
+
+~Roblox:~
+Username - gachasolitudestudio | Display: hiro
+Password - Iciero14
+
+
+His Robox Is Connected To A PlayStation Network Account As Listed Above
+
+
+
+ROBLOX CURRENT COOKIES:
+(still will remain the same for a while)
+
+#HttpOnly_.roblox.com    TRUE    /    TRUE    0   
+
+.RBXIDCHECK   ad294fa6-c56b-43e4-80c8-76fb847d6a05,c269e778-f766-4833-b236-1c10c9e755e2; 
+
+#HttpOnly_.roblox.com    TRUE    /    TRUE    0    
+
+.ROBLOSECURITY  _|WARNING:-DO-NOT-SHARE-THIS.--Sharing-this-will-allow-someone-to-log-in-as-you-and-to-steal-your-ROBUX-and-items.|_CAEaAhACIhwKBGR1aWQSFDEwODU4OTA0Mjc2NTA1NzI2MTI3KAM.ZSU8piQf0YbF9b-ABB2NaKd-oq9apfMoJXkhfitRMZAMGEjYd8OMRxiNlLbg1txelCTjVYYP8vnkLvnSA4CP6oSVnjkwbtku_WX8PQfNKiVAx27Tp4eM27v0w9VlNLrmIbNtrgs2Qnn3Rj8oZ66ZMh1bnRBfBJOPVsfyKS2tYV76HGsmX3mCWqARRvGhXSLzlRjvtf0aGr477A8DlxEE5qap8BCJpBnxUMh-Ql2mfSLD56Tf9wrx_iR-CTifUP279-h9QKNzPhAPA8hogVQmkq9QeuzyibLnNnT4qrSD1iqYi-TtC-3MKrasdJ2kFXN-YdR7ycTXnj7BRw7kWsN4TBAbupcnAuCyvdW0HcNIy897-LHs5VLvl2bRwXVp__nonDdKFD4JM_8siyMTawsVy5Bx3siCO76I0oxTq3j9N5atRsEO5FSUpMMuFicpTDINsv2kI0kWvCaQIy1JcwUWFucnksYmtW7ApDXkmTcjXyq_6T80-CPZZM541hg-kCglR1vg9e8mJz_FDDrcc847OJvruzn6YQf6NFEIxklmlC8tojwXUvFVlbqedHK6uY3yX3NbgFR9MA5BU3z6RUqd-ZXFz33qqzgwzGDO2OIFT4QW3lit_nJcL_7WFdy9Sgf41PGLUTcevMtAAfgtYMkcp_GbF31RGrV4xOVKSIktrHEnH0GYuGIWFbDdvBAHumk3RS7UDfE2F6EIaL34dXUq9DXzwuWXYUsc5YLYtk3LdYvlKOm6fpUa5gdFmGcm60y6JWhNrbmPUZpaxmgT7_8q7YdoZhSBbVX-EZ3HZ2whba2VP3Kz; 
+
+#HttpOnly_.roblox.com    TRUE    /    FALSE    0    GuestData    UserID=-2081411620; 
+
+#HttpOnly_.roblox.com    TRUE    /    FALSE    0    RBXEventTrackerV2    CreateDate=11/23/2025 01:25:51&rbxid=8202301002&browserid=1745132422046001; 
+
+#HttpOnly_.roblox.com    TRUE    /    FALSE    0    rbx-ip2    1
+
+
+
+PREVIOUS DATABREACHES HE WAS IN:
+
+id: 02ed932166d5abb3
+LOG: connect.ubisoft.com:harry.duchemindelorge@gmail.com:H@rriye2312!!
+domain: ['ubisoft.com']
+subdomain: ['connect.ubisoft.com']
+version: 1834828149579317200
+id: 09bf979d1918f4d3
+LOG: account.hoyoverse.com:harry.duchemindelorge@gmail.com:Oppioppi2310
+domain: ['hoyoverse.com']
+subdomain: ['account.hoyoverse.com']
+version: 1834818692409458700
+id: cb885e3899f2792f
+LOG: toomics.com:harry.duchemindelorge@gmail.com:Oppioppi
+domain: ['toomics.com']
+version: 1834834791679131600
+id: d65574a87ba67c5e
+LOG: overlay.cdn.ubisoft.com:harry.duchemindelorge@gmail.com:H@rriye2312!!
+domain: ['ubisoft.com']
+subdomain: ['overlay.cdn.ubisoft.com']
+version: 1834829181114908700
+
+
+
+
+His Chrome Search History:
+
+2025-11-04 20:52:20 - Spider Matriarch - Arthropod Phobia Expansions (https://arphex.miraheze.org/wiki/Spider_Matriarch)
+2025-11-03 16:57:03 - Spider Prowler - Arthropod Phobia Expansions (https://arphex.miraheze.org/wiki/Spider_Prowler)
+2025-11-03 16:56:38 - Butterfly Bewitcher - Arthropod Phobia Expansions (https://arphex.miraheze.org/wiki/Butterfly_Bewitcher)
+2025-11-03 16:41:24 - Server | Aternos | Free Minecraft Server (https://aternos.org/server/)
+2025-11-03 16:41:21 - Servers | Aternos | Free Minecraft Server (https://accounts.google.com/ServiceLogin?access_type=online&app_domain=https%3A%2F%2Faternos.org&authuser=0&client_id=853067141497-24lhsecgk8lm86qat7nolobpn791o2r6.apps.googleusercontent.com&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAPURMm7YHzsw07deznpv1HPNXZJoOgyxPnIOECvNjmFXU8wHS3UiXkQFLuU4YmaBa4kiFq8zF6KD_UERUndRlgGlFezaN2DJ2-u2uEpHcGUOiwXp2-_joGhh0TdniOthCa_oHJmIqWHBCX1mUjrwAB82Jr07soSB5IjvfVf0uLC7XOa2h12mMAGromvaNL3tlyncE7m9Md-nP-WubW5-YQkIwWCKBwqhNxAIrH6Nj4MLDz7Jz00ib8fNIoqjz5w73QGPSuT_iiE-ClK8VALRc-1EaDdl97j3NsrhNskv7LfMga9-Fr8TltLf4OzGXhDc-gUKvwo2vZ7iYLF73QV9cVKTNalEE5tw2jNMeLE_JLg44C7762_DMrI5YKqvQH-GpS_NgPCFpS3buUk0KmfMnRfVF5iCMDISCnBIDp46e96yuBJggkJj6TQuXtB9NbmQjNKkQzeSWOZx4gtt87nYRBpq3ND1w%26flowName%3DGeneralOAuthFlow%26as%3DS1209694551%253A1762188073957015%26client_id%3D853067141497-24lhsecgk8lm86qat7nolobpn791o2r6.apps.googleusercontent.com%23&dsh=S1209694551%3A1762188073957015&flowName=GeneralOAuthFlow&o2v=2&opparams=%253F&passive=true&prompt=select_account&redirect_uri=https%3A%2F%2Faternos.org%2Fauth%2Fgoogle-login&response_type=code&sacu=1&scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email&service=lso&state=ewwqN5PYQTU4WwzAS9Qjl1KSRwnDeYoYhRJ8wSQcPAG2XMwOhFjn71a73VH2T80L)
+2025-11-03 16:41:21 - Servers | Aternos | Free Minecraft Server (https://accounts.google.com/signin/oauth/consent?authuser=0&part=AJi8hAPURMm7YHzsw07deznpv1HPNXZJoOgyxPnIOECvNjmFXU8wHS3UiXkQFLuU4YmaBa4kiFq8zF6KD_UERUndRlgGlFezaN2DJ2-u2uEpHcGUOiwXp2-_joGhh0TdniOthCa_oHJmIqWHBCX1mUjrwAB82Jr07soSB5IjvfVf0uLC7XOa2h12mMAGromvaNL3tlyncE7m9Md-nP-WubW5-YQkIwWCKBwqhNxAIrH6Nj4MLDz7Jz00ib8fNIoqjz5w73QGPSuT_iiE-ClK8VALRc-1EaDdl97j3NsrhNskv7LfMga9-Fr8TltLf4OzGXhDc-gUKvwo2vZ7iYLF73QV9cVKTNalEE5tw2jNMeLE_JLg44C7762_DMrI5YKqvQH-GpS_NgPCFpS3buUk0KmfMnRfVF5iCMDISCnBIDp46e96yuBJggkJj6TQuXtB9NbmQjNKkQzeSWOZx4gtt87nYRBpq3ND1w&flowName=GeneralOAuthFlow&as=S1209694551:1762188073957015&client_id=853067141497-24lhsecgk8lm86qat7nolobpn791o2r6.apps.googleusercontent.com&pli=1#)
+2025-11-03 16:41:21 - Servers | Aternos | Free Minecraft Server (https://accounts.google.com/ServiceLogin?rart=ANgoxce1KJdy2oao3wm1zQYge-AjJPa74tAi-pdHSbMLccyM2BoZQbJyiEywiSGPDIPpehlurCagDbULSJppVn13_ag_ytHFAyUFnDJGcleT4noYV7VeRc8&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Fconsent%3Fauthuser%3D0%26part%3DAJi8hAPURMm7YHzsw07deznpv1HPNXZJoOgyxPnIOECvNjmFXU8wHS3UiXkQFLuU4YmaBa4kiFq8zF6KD_UERUndRlgGlFezaN2DJ2-u2uEpHcGUOiwXp2-_joGhh0TdniOthCa_oHJmIqWHBCX1mUjrwAB82Jr07soSB5IjvfVf0uLC7XOa2h12mMAGromvaNL3tlyncE7m9Md-nP-WubW5-YQkIwWCKBwqhNxAIrH6Nj4MLDz7Jz00ib8fNIoqjz5w73QGPSuT_iiE-ClK8VALRc-1EaDdl97j3NsrhNskv7LfMga9-Fr8TltLf4OzGXhDc-gUKvwo2vZ7iYLF73QV9cVKTNalEE5tw2jNMeLE_JLg44C7762_DMrI5YKqvQH-GpS_NgPCFpS3buUk0KmfMnRfVF5iCMDISCnBIDp46e96yuBJggkJj6TQuXtB9NbmQjNKkQzeSWOZx4gtt87nYRBpq3ND1w%26flowName%3DGeneralOAuthFlow%26as%3DS1209694551%253A1762188073957015%26client_id%3D853067141497-24lhsecgk8lm86qat7nolobpn791o2r6.apps.googleusercontent.com%26pli%3D1&authuser=0)
+2025-11-03 16:41:21 - Servers | Aternos | Free Minecraft Server (https://accounts.google.com/InteractiveLogin?authuser=0&continue=https://accounts.google.com/signin/oauth/consent?authuser%3D0%26part%3DAJi8hAPURMm7YHzsw07deznpv1HPNXZJoOgyxPnIOECvNjmFXU8wHS3UiXkQFLuU4YmaBa4kiFq8zF6KD_UERUndRlgGlFezaN2DJ2-u2uEpHcGUOiwXp2-_joGhh0TdniOthCa_oHJmIqWHBCX1mUjrwAB82Jr07soSB5IjvfVf0uLC7XOa2h12mMAGromvaNL3tlyncE7m9Md-nP-WubW5-YQkIwWCKBwqhNxAIrH6Nj4MLDz7Jz00ib8fNIoqjz5w73QGPSuT_iiE-ClK8VALRc-1EaDdl97j3NsrhNskv7LfMga9-Fr8TltLf4OzGXhDc-gUKvwo2vZ7iYLF73QV9cVKTNalEE5tw2jNMeLE_JLg44C7762_DMrI5YKqvQH-GpS_NgPCFpS3buUk0KmfMnRfVF5iCMDISCnBIDp46e96yuBJggkJj6TQuXtB9NbmQjNKkQzeSWOZx4gtt87nYRBpq3ND1w%26flowName%3DGeneralOAuthFlow%26as%3DS1209694551%253A1762188073957015%26client_id%3D853067141497-24lhsecgk8lm86qat7nolobpn791o2r6.apps.googleusercontent.com%26pli%3D1&rart=ANgoxce1KJdy2oao3wm1zQYge-AjJPa74tAi-pdHSbMLccyM2BoZQbJyiEywiSGPDIPpehlurCagDbULSJppVn13_ag_ytHFAyUFnDJGcleT4noYV7VeRc8&dsh=S1695612918:1762188078610383&ifkv=ARESoU2UgvF3E0qGHU5jissdT2vPADF4vhiKqJSHjbaOaOoa-N5E7azYPOCzQ2DoOvYXIDYigWpkzQ)
+2025-11-03 16:41:21 - Servers | Aternos | Free Minecraft Server (https://accounts.google.com/signin/oauth/consent?authuser=0&part=AJi8hAPURMm7YHzsw07deznpv1HPNXZJoOgyxPnIOECvNjmFXU8wHS3UiXkQFLuU4YmaBa4kiFq8zF6KD_UERUndRlgGlFezaN2DJ2-u2uEpHcGUOiwXp2-_joGhh0TdniOthCa_oHJmIqWHBCX1mUjrwAB82Jr07soSB5IjvfVf0uLC7XOa2h12mMAGromvaNL3tlyncE7m9Md-nP-WubW5-YQkIwWCKBwqhNxAIrH6Nj4MLDz7Jz00ib8fNIoqjz5w73QGPSuT_iiE-ClK8VALRc-1EaDdl97j3NsrhNskv7LfMga9-Fr8TltLf4OzGXhDc-gUKvwo2vZ7iYLF73QV9cVKTNalEE5tw2jNMeLE_JLg44C7762_DMrI5YKqvQH-GpS_NgPCFpS3buUk0KmfMnRfVF5iCMDISCnBIDp46e96yuBJggkJj6TQuXtB9NbmQjNKkQzeSWOZx4gtt87nYRBpq3ND1w&flowName=GeneralOAuthFlow&as=S1209694551%3A1762188073957015&client_id=853067141497-24lhsecgk8lm86qat7nolobpn791o2r6.apps.googleusercontent.com&pli=1&rapt=AEjHL4NS_5w3RYtsIIflwVBOyfkJSZHxWwZHY0zgpLzQg5JnMKoTYi3aOtJ9PyViwrt3c0UchUabmIGkFlboI4USdkw30iRvVOQ0pacExnNXc9myTI4dCuI)
+2025-11-03 16:41:21 - Servers | Aternos | Free Minecraft Server (https://aternos.org/auth/google-login?state=ewwqN5PYQTU4WwzAS9Qjl1KSRwnDeYoYhRJ8wSQcPAG2XMwOhFjn71a73VH2T80L&code=4%2F0Ab32j91Y5Rsm3bvHOO11kaOwPfKWlYlzUCsCdLW0XTcDtDu0vUU17Jgka2u1lCcqrs_rSg&scope=email+openid+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email&authuser=0&prompt=none)
+2025-11-03 16:41:21 - Servers | Aternos | Free Minecraft Server (https://aternos.org/servers/)
+2025-11-03 16:41:18 - Connexion : comptes Google (https://accounts.google.com/v3/signin/accountchooser?access_type=online&client_id=853067141497-24lhsecgk8lm86qat7nolobpn791o2r6.apps.googleusercontent.com&prompt=select_account&redirect_uri=https%3A%2F%2Faternos.org%2Fauth%2Fgoogle-login&response_type=code&scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email&state=ewwqN5PYQTU4WwzAS9Qjl1KSRwnDeYoYhRJ8wSQcPAG2XMwOhFjn71a73VH2T80L&dsh=S1209694551%3A1762188073957015&o2v=2&service=lso&flowName=GeneralOAuthFlow&opparams=%253F&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAPURMm7YHzsw07deznpv1HPNXZJoOgyxPnIOECvNjmFXU8wHS3UiXkQFLuU4YmaBa4kiFq8zF6KD_UERUndRlgGlFezaN2DJ2-u2uEpHcGUOiwXp2-_joGhh0TdniOthCa_oHJmIqWHBCX1mUjrwAB82Jr07soSB5IjvfVf0uLC7XOa2h12mMAGromvaNL3tlyncE7m9Md-nP-WubW5-YQkIwWCKBwqhNxAIrH6Nj4MLDz7Jz00ib8fNIoqjz5w73QGPSuT_iiE-ClK8VALRc-1EaDdl97j3NsrhNskv7LfMga9-Fr8TltLf4OzGXhDc-gUKvwo2vZ7iYLF73QV9cVKTNalEE5tw2jNMeLE_JLg44C7762_DMrI5YKqvQH-GpS_NgPCFpS3buUk0KmfMnRfVF5iCMDISCnBIDp46e96yuBJggkJj6TQuXtB9NbmQjNKkQzeSWOZx4gtt87nYRBpq3ND1w%26flowName%3DGeneralOAuthFlow%26as%3DS1209694551%253A1762188073957015%26client_id%3D853067141497-24lhsecgk8lm86qat7nolobpn791o2r6.apps.googleusercontent.com%23&app_domain=https%3A%2F%2Faternos.org)
+2025-11-03 16:41:15 - Connexion : comptes Google (https://aternos.org/auth/google-login)
+2025-11-03 16:41:15 - Connexion : comptes Google (https://accounts.google.com/o/oauth2/v2/auth?response_type=code&access_type=online&client_id=853067141497-24lhsecgk8lm86qat7nolobpn791o2r6.apps.googleusercontent.com&redirect_uri=https%3A%2F%2Faternos.org%2Fauth%2Fgoogle-login&state=ewwqN5PYQTU4WwzAS9Qjl1KSRwnDeYoYhRJ8wSQcPAG2XMwOhFjn71a73VH2T80L&scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email&prompt=select_account)
+2025-11-03 16:41:13 - Login or Sign up | Aternos | Free Minecraft Server (https://aternos.org/go/)
+2025-11-03 16:41:07 - Aternos | Minecraft servers. Free. Forever. (https://aternos.org/:en/)
+2025-11-03 14:06:28 - hottykitty - Link in Bio & Creator Tools | Beacons (https://beacons.ai/hottykitty)
+2025-11-03 14:06:26 - Hot encounters in less than 24 hours (https://liaison-rapide.com/plancul/1/lp21.php?pt=auto&id=42&lp=21&affid=213&source=122837&clickid=a463f6c3352a4c898085a2a38fccb254&mail=%7Bemail%7D#)
+2025-11-03 14:06:26 - Hot encounters in less than 24 hours (https://turfq.trackjourneyg.live/c.php?k=63r1l5p2seqav3mqsdvc&clickid=6908b6dfecaa2e00017010ad&affpid=122837&action_id=FRmobile&referrer=https%3A%2F%2Fbeacons.ai%2F&sub1=&sub2=&sub3=&sub4=&sub5=&sub6=&__bjs=eyJiIjp7ImpzIjoxLCJjIjoxLCJjbiI6MSwibSI6MSwiZG0iOjgxOTIsIm1jZiI6MCwiYmEiOjEsIm1wNGEiOjEsIm1wNHQiOjAsIm10Ijo1LCJ0eiI6LTYwLCJ1YSI6Ik1vemlsbGEvNS4wIChMaW51eDsgQW5kcm9pZCAxMDsgSykgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzE0MS4wLjAuMCBNb2JpbGUgU2FmYXJpLzUzNy4zNiIsInAiOiJBbmRyb2lkIiwicnRjIjoxLCJzIjoxLCJ2IjoxfSwiYSI6eyJjMSI6MCwidyI6MCwiY3ciOjAsImFlIjowLCJ0cyI6MH0sIndnIjp7InYiOiJBUk0iLCJyIjoiTWFsaS1HNzEwIiwiZSI6MH0sInMiOnsicHIiOjIuNjI1LCJ3Ijo0MTIsImgiOjkxNSwiaXciOjQxMSwiaWgiOjc4Miwib3ciOjQxMiwib2giOjc4MywiYXciOjQxMiwiYWgiOjkxNSwiY2QiOjI0LCJwZCI6MjR9LCJuIjp7ImUiOjF9LCJoIjp7ImhjIjo4LCJrbCI6IjAifSwibSI6eyJhIjoxLCJnIjoxLCJtIjoxfSwidCI6eyJlIjoxLCJwIjo1LCJwZSI6MX0sInN0Ijp7ImwiOjEsInMiOjEsImkiOjF9LCJudyI6eyJkIjoxMDAwMCwiZSI6IjRnIiwiciI6NTAsInQiOiJ3aWZpIn0sImYiOjAsIm13IjoxfQ==&__originalReferer=https%3A%2F%2Fbeacons.ai%2F)
+2025-11-03 14:06:26 - Hot encounters in less than 24 hours (https://www.ever-trck.com/BMQCN2/9B9DM/?uid=39&sub1={email}&sub2=122837&sub3={subsource}&sub5=d44bdo7da56s73ahsn5g)
+2025-11-03 14:06:26 - Hot encounters in less than 24 hours (https://liaison-rapide.com/offer/?id=42&lp=21&affid=213&source=122837&clickid=a463f6c3352a4c898085a2a38fccb254&mail=%7Bemail%7D)
+2025-11-03 14:06:26 - Hot encounters in less than 24 hours (https://liaison-rapide.com/plancul/1/lp21.php?pt=auto&id=42&lp=21&affid=213&source=122837&clickid=a463f6c3352a4c898085a2a38fccb254&mail=%7Bemail%7D)
+2025-11-03 14:06:25 - Redirecting... (https://tone.affomelody.com/click?pid=122837&offer_id=25)
+2025-11-03 14:06:25 - Redirecting... (https://fir.binpdone.com/c.php?k=63r1l5p2seqav3mqsdvc&clickid=6908b6dfecaa2e00017010ad&affpid=122837&action_id=FRmobile&referrer=https%3A%2F%2Fbeacons.ai%2F&sub1=&sub2=&sub3=&sub4=&sub5=&sub6=)
+2025-11-03 14:06:25 - Redirecting... (https://turfq.trackjourneyg.live/c.php?k=63r1l5p2seqav3mqsdvc&clickid=6908b6dfecaa2e00017010ad&affpid=122837&action_id=FRmobile&referrer=https%3A%2F%2Fbeacons.ai%2F&sub1=&sub2=&sub3=&sub4=&sub5=&sub6=)
+2025-11-03 14:06:18 - hottykitty - Link in Bio & Creator Tools | Beacons (http://beacons.ai/hottykitty)
+2025-11-02 20:52:58 - Spider Prowler - Arthropod Phobia Expansions (https://arphex.miraheze.org/wiki/Spider_Prowler#:~:text=Huge%20spider%20miniboss%20spawning%20rarely,way%20to%20obtain%20Abyssal%20Crystals.)
+2025-11-02 15:21:16 - Crafting Recipes List (1.12.2) | MrCrayfish's Furniture Mod Wiki | Fandom (https://mrcrayfishs-furniture-mod.fandom.com/wiki/Crafting_Recipes_List_(1.12.2))
+2025-10-30 13:29:49 - Download Super Mario 64 DS ROM - Nintendo DS Game (https://romsfun.com/download/super-mario-64-ds-120024/1)
+2025-10-30 13:29:47 - Download Super Mario 64 DS ROM - Nintendo DS Game (https://romsfun.com/download/super-mario-64-ds-120024)
+2025-10-30 13:29:42 - Super Mario 64 DS ROM - Nintendo DS Game (https://romsfun.com/roms/nintendo-ds/super-mario-64-ds.html)
+2025-10-30 13:29:37 - New Super Mario Bros - Nintendo DS (NDS) rom télécharger | WoWroms.com (https://wowroms.com/fr/roms/nintendo-ds/new-super-mario-bros/18847.html)
+2025-10-30 13:26:51 - New Super Mario Bros - Nintendo DS (NDS) rom télécharger | WoWroms.com | start download (https://wowroms.com/fr/roms/nintendo-ds/download-new-super-mario-bros/18847.html)
+2025-10-30 10:26:35 - NOS BOUTIQUES – MINISO (https://www.miniso.fr/pages/nos-boutiques)
+2025-10-30 10:26:18 - Miniso.fr | Miniso débarque en France – MINISO (https://www.miniso.fr/)
+2025-10-29 17:57:14 - Download Syobon Poco 3D Action Game Latest Version 1.7.4 Android APK File (https://m.apkpure.com/syobon-poco-3d-action-game/net.stardia.SyoboonMusou/download)
+2025-10-29 17:57:08 - Syobon Poco 3D Action Game APK for Android Download (https://m.apkpure.com/syobon-poco-3d-action-game/net.stardia.SyoboonMusou)
+2025-10-28 05:21:49 - paramètres‬ · tableau de bord‬ | ‭osu!‬ (https://osu.ppy.sh/home/account/edit#avatar)
+2025-10-28 05:21:33 - Hiroytt‬ · informations du joueur‬ | ‭osu!‬ (https://osu.ppy.sh/users/38654817)
+2025-10-28 05:21:24 - welcome‬ | ‭osu!‬ (https://osu.ppy.sh/)
+2025-10-28 02:02:38 - Discord - Group Chat That’s All Fun & Games (https://discord.com/)
+2025-10-28 02:02:36 - Discord Blog (https://discord.com/blog)
+2025-10-27 16:13:51 - Rhythia (https://www.rhythia.com/)
+2025-10-26 09:50:11 - Karatéka | Wiki Pokémon | Fandom (https://pokemon.fandom.com/fr/wiki/Karat%C3%A9ka)
+2025-10-26 09:50:03 - Karatéka — Poképédia (https://www.pokepedia.fr/Karat%C3%A9ka)
+2025-10-26 03:12:05 - G2G: World Leading Digital Marketplace Platform (https://www.g2g.com/)
+2025-10-25 10:03:52 - Acheter No Man's Sky - PC & Mac (Steam) (https://www.instant-gaming.com/fr/414-acheter-steam-no-man-s-sky-pc-mac-steam/?_gl=1*uyq2o8*_up*MQ..*_gs*MQ..&gclid=CjwKCAjw6vHHBhBwEiwAq4zvA6mVrxp3Pw5sXWgBpVWkyP3dpXQjpCwu3T5rdrmxQZ4NAgzWTdXYchoCyzEQAvD_BwE)
+2025-10-25 10:03:52 - Acheter No Man's Sky - PC & Mac (Steam) (https://www.instant-gaming.com/fr/414-acheter-no-man-s-sky-pc-mac-steam/?_gl=1*uyq2o8*_up*MQ..*_gs*MQ..&gclid=CjwKCAjw6vHHBhBwEiwAq4zvA6mVrxp3Pw5sXWgBpVWkyP3dpXQjpCwu3T5rdrmxQZ4NAgzWTdXYchoCyzEQAvD_BwE)
+2025-10-25 10:03:49 - Achetez vos jeux vidéo moins cher sur PC et consoles - Instant Gaming (https://www.instant-gaming.com/fr/rechercher/?query=no%20ma)
+2025-10-25 10:03:48 - Achetez vos jeux vidéo moins cher sur PC et consoles - Instant Gaming (https://www.instant-gaming.com/fr/rechercher/?query=no%20man)
+2025-10-25 10:03:48 - Achetez vos jeux vidéo moins cher sur PC et consoles - Instant Gaming (https://www.instant-gaming.com/fr/rechercher/?query=no%20m)
+2025-10-25 10:03:47 - Achetez vos jeux vidéo moins cher sur PC et consoles - Instant Gaming (https://www.instant-gaming.com/fr/rechercher/?query=no)
+2025-10-25 10:03:47 - Achetez vos jeux vidéo moins cher sur PC et consoles - Instant Gaming (https://www.instant-gaming.com/fr/rechercher/?query=n)
+2025-10-25 10:03:42 - Achetez vos jeux vidéo moins cher sur PC et consoles - Instant Gaming (https://www.googleadservices.com/pagead/aclk?sa=L&ai=DChsSEwju1p69jL-QAxWKW0cBHewZN6YYACICCAEQABoCcXU&co=1&ase=3&agsac=xqxgAwQIUwE&gclid=CjwKCAjw6vHHBhBwEiwAq4zvA6mVrxp3Pw5sXWgBpVWkyP3dpXQjpCwu3T5rdrmxQZ4NAgzWTdXYchoCyzEQAvD_BwE&ei=eaD8aMShH4XT5NoPrtuWgQ8&ohost=www.google.com&cid=CAESwwHg9nQHhURyu1A_DwOr6_-Gp1TBMUrsuaQFoi5Zw566u6IJVpjqcwxuTfOam0L-ViciUdkUP4OdITHNQCtsfCNeHza5uoJjFjJOlHsKMxLpcgK7v-8FMRO0imK35J5v831GeIBrVVfPEMF9EkDo2HGAdLd1SQpK6YdWMxBzCEY90NOwUtLxhqUiE_rP2i5Rrzc0mh9iJT_muOCTDwtraE1OiMSmoFHPK4SBBPJwzcdhLqRxKMYq4AyIkkk_gTo8QAKpF2w&sig=AOD64_0uTleH0fj5U85DAkL9SLj_4xwoEw&q&sqi=2&adurl&ved=2ahUKEwiEwpi9jL-QAxWFKVkFHa6tJfAQ0Qx6BAgIEAE&ms=CoACEZ4ugTFt_ImTayfKZ4NqWQQ_Ia3IKc0X1bGBio-ganPuq70FMkJbxFmLa-3g4PHRIYNW1w8eK_r9DjrTFOrUJ0wXJ0z6_4BxERYM67h8AuDKBXBWDHdo2YtrLcwA9HbcI0aWSKD7ar8hDvtyH7EUnkGiaIeTkMjk9DpUrdNkJTvlKBQqV17ApCn7taT97kmlVAaOjGlyinu7W-EYiVMtj2jEr2aKrb1nzQhdB4c-AlDew9sJVNdcE3d8dgcuTx091sQtgLPb05Qzeg5NZiLglqaB_2oSO8Cz20wTJEdZOldPCRoK9lpV46tsevcJpjKLa_9zFQgdb-j9who1Jj3k1QqAAnHO_7fLJk2_MAFACaeBdaAoVns0ReuPYo_MMbU4l0F0fhuAJxCTydTGrgBj8-5fqW57QZAeX583EJEnxIxB6vKmypIzJPPqRfo9S0bAvCZOX-lniYJmoVISIdsHTOOTpE5zhNITfjmXYIjxWm6hbIsVrUqUcneP9BnbzhVxS9ZQwefUorolDytKkE6JP1bsyu2RaQWxTd9mVizIgqgwjRr5yCa2DeFS9N_QO9jEQFShinSVOSt1vae2Xf-cD1Q5DIrkmQHTmZRFYN39yjsiFwHsJuZNeAEBSaW-th9pZgqI5b4hbpZY0VxIgTpfNjwtEpzh0B2MOp1mqqUQlUuXkBkSEPeF84voJtV9ch4yrk4JU-E&nis=12&uk=1761386622044)
+2025-10-25 10:03:42 - Achetez vos jeux vidéo moins cher sur PC et consoles - Instant Gaming (https://www.instant-gaming.com/fr/?utm_source=google&utm_medium=cpc&utm_campaign=19014767005&utm_content=143816425597&utm_term=instant%20gaming&gad_source=1&gad_campaignid=19014767005&gclid=CjwKCAjw6vHHBhBwEiwAq4zvA6mVrxp3Pw5sXWgBpVWkyP3dpXQjpCwu3T5rdrmxQZ4NAgzWTdXYchoCyzEQAvD_BwE)
+2025-10-25 09:03:20 - SocialAut (https://socialaut.com/)
+2025-10-25 04:25:14 - IVAO - International Virtual Aviation Organisation (https://ivao.aero/)
+2025-10-24 05:39:52 - Chef-de-Fer | Pokédex (https://www.pokemon.com/fr/pokedex/chef-de-fer)
+2025-10-23 23:44:49 - VelocityOne Flightdeck - Game Compatibility Guide (https://support.turtlebeach.com/s/article/velocityone-flightdeck-game-compatibility-guide?language=fr)
+2025-10-23 23:44:44 - Topic Detail (https://support.turtlebeach.com/s/topic/0TOUR0000000FDZ4A2/velocityone-flightdeck?language=fr)
+2025-10-23 23:44:36 - Simulation (https://support.turtlebeach.com/s/simulation?language=fr&co=fr_FR)
+2025-10-23 23:44:31 - Simulation (https://support.turtlebeach.com/s/simulation?language=en_US)
+2025-10-23 23:44:17 - Verifying... (https://beta.doublecounter.gg/v/343v49f2t41)
+2025-10-23 18:52:32 - DCS: F/A-18C (https://www.digitalcombatsimulator.com/en/shop/modules/hornet/)
+2025-10-23 18:25:52 - Digital Combat Simulator | DCS World | Combat Simulator (https://www.digitalcombatsimulator.com/en)
+2025-10-23 18:25:52 - Digital Combat Simulator | DCS World | Combat Simulator (https://www.digitalcombatsimulator.com/en/)
+2025-10-23 18:25:46 - DCS 2.9.21.16362 (https://www.digitalcombatsimulator.com/en/news/changelog/release/2.9.21.16362/)
+2025-10-23 14:23:06 - ( ✦ ) Home - Roblox (https://www.roblox.com/home)
+2025-10-23 14:22:49 - ( ✦ ) People - Roblox (https://www.roblox.com/search/users?keyword=ioi_ty1)
+2025-10-23 14:22:33 - ( ✦ ) Home - Roblox (https://www.roblox.com/?nl=true)
+2025-10-23 14:21:55 - Log in to Roblox (https://www.roblox.com/Login)
+2025-10-23 04:53:13 - Live Rain Radar Map | Zoom Earth (https://zoom.earth/maps/radar/#view=48.20984,-1.70918,8.8z)
+2025-10-23 04:53:02 - Live Rain Radar Map | Zoom Earth (https://zoom.earth/maps/radar/#view=48.22657,-1.70105,8.8z)
+2025-10-23 04:53:01 - Live Rain Radar Map | Zoom Earth (https://zoom.earth/maps/radar/#view=49.44909,-1.24293,8.8z)
+2025-10-23 04:52:56 - Live Rain Radar Map | Zoom Earth (https://zoom.earth/maps/radar/#view=49.436444,-1.155436,9.09z)
+2025-10-23 04:52:56 - Live Rain Radar Map | Zoom Earth (https://zoom.earth/maps/radar/#view=49.404224,-1.108153,9.37z)
+2025-10-23 04:52:55 - Live Rain Radar Map | Zoom Earth (https://zoom.earth/maps/radar/#view=49.402023,-1.108413,9.45z)
+2025-10-23 04:52:55 - Live Rain Radar Map | Zoom Earth (https://zoom.earth/maps/radar/#view=49.42907,-0.981552,10.16z)
+2025-10-23 04:52:54 - Live Rain Radar Map | Zoom Earth (https://zoom.earth/maps/radar/#view=49.842296,-0.981476,10.27z)
+2025-10-23 04:52:53 - Live Rain Radar Map | Zoom Earth (https://zoom.earth/maps/radar/#view=49.843159,-0.977565,10.27z)
+2025-10-23 04:52:52 - Live Rain Radar Map | Zoom Earth (https://zoom.earth/maps/radar/#view=49.971674,-0.639869,10.27z)
+2025-10-23 04:52:50 - Live Rain Radar Map | Zoom Earth (https://zoom.earth/maps/radar/#view=49.57116,-0.6908,8.36z)
+2025-10-23 04:52:49 - Live Rain Radar Map | Zoom Earth (https://zoom.earth/maps/radar/#view=49.54407,-0.71864,8.36z)
+2025-10-23 04:52:49 - Live Rain Radar Map | Zoom Earth (https://zoom.earth/maps/radar/#view=48.94912,-1.03889,8.36z)
+2025-10-23 04:52:48 - Live Rain Radar Map | Zoom Earth (https://zoom.earth/maps/radar/#view=48.7163,-1.3446,7.12z)
+2025-10-23 04:52:47 - Live Rain Radar Map | Zoom Earth (https://zoom.earth/maps/radar/#view=47.398,2.312,6z)
+2025-10-23 04:52:47 - Paris, France | Live Rain Radar Map | Zoom Earth (https://zoom.earth/places/france/paris/#map=radar)
+2025-10-23 04:52:43 - London, England, United Kingdom | Live Rain Radar Map | Zoom Earth (https://zoom.earth/places/united-kingdom/london/#map=radar)
+2025-10-23 04:52:37 - London, England, United Kingdom | Live Rain Radar Map | Zoom Earth (https://zoom.earth/maps/radar/#view=43.5,-2.4,4.59z)
+2025-10-23 04:52:37 - Live Rain Radar Map | Zoom Earth (https://zoom.earth/maps/radar/#view=43.5,-2.6,4.59z)
+2025-10-23 04:52:37 - Live Rain Radar Map | Zoom Earth (https://zoom.earth/maps/radar/#view=42,-15.8,4.59z)
+2025-10-23 04:52:36 - Live Rain Radar Map | Zoom Earth (https://zoom.earth/maps/radar/#view=42.6,-39.4,4.59z)
+2025-10-23 04:52:35 - Live Rain Radar Map | Zoom Earth (https://zoom.earth/maps/radar/#view=42.4,-48.3,4.59z)
+2025-10-23 04:52:35 - Live Rain Radar Map | Zoom Earth (https://zoom.earth/maps/radar/#view=42,-31,4.59z)
+2025-10-23 04:52:35 - Live Rain Radar Map | Zoom Earth (https://zoom.earth/maps/radar/#view=37.8,-11.6,4.59z)
+2025-10-23 04:52:34 - Live Rain Radar Map | Zoom Earth (https://zoom.earth/maps/radar/#view=13.8,-37.6,4.59z)
+2025-10-23 04:52:34 - Live Rain Radar Map | Zoom Earth (https://zoom.earth/maps/radar/#view=12.3,-39.7,4.59z)
+2025-10-23 04:52:33 - Live Rain Radar Map | Zoom Earth (https://zoom.earth/maps/radar/#view=8.8,-74.6,4.59z)
+2025-10-23 04:52:33 - Live Rain Radar Map | Zoom Earth (https://zoom.earth/maps/radar/#view=9.46,-74.85,5.03z)
+2025-10-23 04:52:33 - Live Rain Radar Map | Zoom Earth (https://zoom.earth/maps/radar/#view=10.997,-74.914,6.21z)
+2025-10-23 04:52:32 - Live Rain Radar Map | Zoom Earth (https://zoom.earth/maps/radar/#view=11.751,-75.081,6.61z)
+2025-10-23 04:52:32 - Live Rain Radar Map | Zoom Earth (https://zoom.earth/maps/radar/#view=14.38302,-74.66222,8.56z)
+2025-10-23 04:52:31 - Tropical Storm Melissa LIVE Tracker, Updates & Forecast | Zoom Earth (https://zoom.earth/storms/melissa-2025/#map=radar)
+2025-10-23 04:52:28 - Tropical Storm Melissa LIVE Tracker, Updates & Forecast | Zoom Earth (https://zoom.earth/maps/radar/#view=14.07647,-74.8057,8.56z)
+2025-10-23 04:52:28 - Live Rain Radar Map | Zoom Earth (https://zoom.earth/maps/radar/#view=14.07591,-74.80557,8.56z)
+2025-10-23 04:52:27 - Live Rain Radar Map | Zoom Earth (https://zoom.earth/maps/radar/#view=12.69387,-74.28446,8.56z)
+2025-10-23 04:52:26 - Live Rain Radar Map | Zoom Earth (https://zoom.earth/maps/radar/#view=10.3733,-75.3244,7.13z)
+2025-10-23 04:52:25 - Live Rain Radar Map | Zoom Earth (https://zoom.earth/maps/radar/#view=6.43,-76.24,5.63z)
+2025-10-23 04:52:25 - Live Rain Radar Map | Zoom Earth (https://zoom.earth/maps/radar/#view=6.25,-76.3,5.58z)
+2025-10-23 04:52:24 - Live Rain Radar Map | Zoom Earth (https://zoom.earth/maps/radar/#view=-4.2,-77.2,4z)
+2025-10-23 04:52:24 - Live Rain Radar Map | Zoom Earth (https://zoom.earth/maps/radar/#view=-4.2,-77.2,3.97z)
+2025-10-23 04:52:24 - Live Rain Radar Map | Zoom Earth (https://zoom.earth/maps/radar/#view=-3.2,-76.7,3.84z)
+2025-10-23 04:52:24 - Live Rain Radar Map | Zoom Earth (https://zoom.earth/maps/radar/#view=0.4,-76.7,3.53z)
+2025-10-23 04:52:23 - Live Rain Radar Map | Zoom Earth (https://zoom.earth/maps/radar/)
+2025-10-23 04:52:22 - Live Rain Radar Map | Zoom Earth (https://zoom.earth/maps/radar/#view=39,-7.2,3.42z)
+2025-10-23 04:52:11 - Live Rain Radar Map | Zoom Earth (https://zoom.earth/maps/radar/#view=44.77,3.58,5.1z)
+2025-10-23 04:52:08 - Live Rain Radar Map | Zoom Earth (https://zoom.earth/maps/radar/#view=44.76,3.58,5.1z)
+2025-10-23 04:52:08 - Live Rain Radar Map | Zoom Earth (https://zoom.earth/maps/radar/#view=39.2,-15.5,4.17z)
+2025-10-23 04:52:07 - Live Rain Radar Map | Zoom Earth (https://zoom.earth/maps/radar/#view=41.1,2.2,4.17z)
+2025-10-23 04:52:06 - Live Rain Radar Map | Zoom Earth (https://zoom.earth/maps/radar/#view=41.7,8.2,4.17z)
+2025-10-23 04:52:06 - Live Rain Radar Map | Zoom Earth (https://zoom.earth/maps/radar/#view=46.9,29.4,4.17z)
+2025-10-23 04:52:05 - Live Rain Radar Map | Zoom Earth (https://zoom.earth/maps/radar/#view=49.2,32.3,4.68z)
+2025-10-23 04:52:05 - Live Rain Radar Map | Zoom Earth (https://zoom.earth/maps/radar/#view=49.4,32.4,4.72z)
+2025-10-23 04:52:05 - Live Rain Radar Map | Zoom Earth (https://zoom.earth/maps/radar/#view=53.6474,38.6597,7.31z)
+2025-10-23 04:52:03 - Live Rain Radar Map | Zoom Earth (https://zoom.earth/maps/radar/#view=51.519,35.535,6.54z)
+2025-10-23 04:52:02 - Live Rain Radar Map | Zoom Earth (https://zoom.earth/maps/radar/#view=52.72,36.85,5.23z)
+2025-10-23 04:52:02 - Live Rain Radar Map | Zoom Earth (https://zoom.earth/maps/radar/#view=49.63,32.07,5.23z)
+2025-10-23 04:52:01 - Live Rain Radar Map | Zoom Earth (https://zoom.earth/maps/radar/#view=47.34,23.85,5.23z)
+2025-10-23 04:52:00 - Live Rain Radar Map | Zoom Earth (https://zoom.earth/maps/radar/#view=47.76,16.84,5.23z)
+2025-10-23 04:51:59 - Live Rain Radar Map | Zoom Earth (https://zoom.earth/maps/radar/#view=48.72,-1.34,5.23z)
+2025-10-23 04:51:58 - Live Rain Radar Map | Zoom Earth (https://zoom.earth/maps/radar/#view=47.87,-2.07,5.93z)
+2025-10-23 04:51:58 - Live Rain Radar Map | Zoom Earth (https://zoom.earth/maps/radar/#view=47.867,-2.031,6.02z)
+2025-10-23 04:51:58 - Live Rain Radar Map | Zoom Earth (https://zoom.earth/maps/radar/#view=47.651,-2.239,6.21z)
+2025-10-23 04:51:28 - Live Rain Radar Map | Zoom Earth (https://zoom.earth/maps/radar/#view=48.331,-1.672,6.87z)
+2025-10-23 04:51:24 - Live Rain Radar Map | Zoom Earth (https://zoom.earth/maps/radar/#view=48.471,-1.663,6.87z)
+2025-10-23 04:51:23 - Live Rain Radar Map | Zoom Earth (https://zoom.earth/maps/radar/#view=47.843,-1.599,6.87z)
+2025-10-23 04:51:22 - Live Rain Radar Map | Zoom Earth (https://zoom.earth/maps/radar/#view=47.6843,-1.6118,7.26z)
+2025-10-23 04:51:22 - Live Rain Radar Map | Zoom Earth (https://zoom.earth/maps/radar/#view=47.4516,-1.5825,7.54z)
+2025-10-23 04:51:21 - Live Rain Radar Map | Zoom Earth (https://zoom.earth/maps/radar/#view=47.2673,-1.7059,7.21z)
+2025-10-23 04:51:20 - Live Rain Radar Map | Zoom Earth (https://zoom.earth/maps/radar/#view=47.4928,-0.2725,7.21z)
+2025-10-23 04:51:17 - Live Rain Radar Map | Zoom Earth (https://zoom.earth/maps/satellite/#view=47.4928,-0.2725,7.21z)
+2025-10-23 04:51:12 - Zoom Earth | Weather Map & Hurricane Tracker (https://zoom.earth/)
+2025-10-21 14:45:13 - McDonnell Douglas F-15C (https://aviationsmilitaires.net/v3/kb/aircraft/show/8749/mcdonnell-douglas-f-15c)
+2025-10-21 14:44:52 - F-15A | War Thunder Wiki (https://wiki.warthunder.com/unit/f_15a)
+2025-10-20 22:40:28 -  (https://auth.openai.com/api/accounts/authorize?client_id=app_X8zY6vW2pQ9tR3dE7nK1jL5gH&scope=openid%20email%20profile%20offline_access%20model.request%20model.read%20organization.read%20organization.write&response_type=code&redirect_uri=https%3A%2F%2Fchatgpt.com%2Fapi%2Fauth%2Fcallback%2Fopenai&audience=https%3A%2F%2Fapi.openai.com%2Fv1&device_id=1b60ef80-8d3d-42ab-9f45-cba11ea87704&prompt=login&screen_hint=login_or_signup&ext-oai-did=1b60ef80-8d3d-42ab-9f45-cba11ea87704&auth_session_logging_id=c3ff65c0-85ea-4d64-89a2-1ce9d13112d1&state=9HZb7OLKvWa5oZv-tgwq2lPTqNNHN3-YvydCTmOgQyE)
+2025-10-20 22:40:28 -  (https://auth.openai.com/log-in-or-create-account)
+2025-10-20 22:40:26 - ChatGPT | Smart, Fast & Free AI Chat (https://chatgpt.com/auth/login?next=%2Fsora%2F)
+2025-10-20 22:40:21 - ChatGPT | Smart, Fast & Free AI Chat (https://chatgpt.com/)
+2025-10-20 22:39:44 - Sora (https://sora.com/)
+2025-10-20 22:39:44 - Sora (https://sora.chatgpt.com/)
+2025-10-20 22:39:21 - Adobe Firefly (https://www.googleadservices.com/pagead/aclk?sa=L&ai=DChsSEwjnyN6G7LOQAxW-koMHHbhJGvkYACICCAEQARoCZWY&ae=2&co=1&ase=3&agsac=3m32y3XMyCU&gclid=CjwKCAjwu9fHBhAWEiwAzGRC_49-2p6lU28oCcIsAqZudi-_3SIOCr6LgDNq08B4HW-LLf7bwjzWRRoC260QAvD_BwE&ohost=www.google.com&cid=CAESxAHg9hhS8H8T6aa-Sy70v-xrhVskyf2GxewkUyNaVZ5pV6rLf8DAOT6FJFqm4DaabxGBKRCA4zEZDmaKewpn1Mf-Ru45sjSOr8J9oWY1viFzNSNawt8Q3MQTXhLg2Vl5yugHa4exPne5ANgbN_1thV2zqx7q5TfedKeUtYt70GwHqTFZSLSkB9AGz1H_EuyLB6KOQRfzFp3Xoo1H5aT1-8ETJSzThMO1XGqiIQofr1HQZ89YKg454-LGBZo0QABaPCdfP9rx&sig=AOD64_1xroTBY_w5YNnwyDkDIhGXRqzIcA&q&adurl&ved=2ahUKEwiH_NeG7LOQAxXzSfEDHdHtL1QQ0Qx6BAgKEAE&ms=CoACg7tguiQ0l29sxkF0G9R1LQeF2nFvzfpFhM5Jt0Pg-4ghCWx7RxV7eLHi9tKtb5EZLmUSV1J94wHvtPzac8xu-NsE3tZ9VjtGVWjVAiq-TNbtXbg6xXwFBfwIc5D8tIrYxIUv-xsUcm76GwrElETrV47RUvo_WcIO74z1HxOH1vksVsLIrxtzpbjX7kc2k7XoFOz4x-pR9VBUuck33CPeSQWnDCvoLmiM1ukrpgp5PVsXzM3bIvQVxg-5GAs_tliv2QmvdmQhGO0K9DfGL4YoKoPvRwA1Uo_wm7C7ENDgw4-T2mHv00jy9IScGkn8KOO_jFKuPi-aazmy4jMlZ1QrGQqAArCxtSEJvhDtqL7tm46lPDPvq3RLZ_zD6b4jCPE_4FODtmsoPSxIElrddKZCd3TR7BFYmpvfuxKQiZECnIhAntRB59SMbI0-UOCOgAXrpZ2YZs_5CqueVLLSBQIwQcVgYap5RwpHj2yzUfG4YPAv5V-YbcSXA2j2nBSYUAMAfb_z9hs9KRwd2sj4SBS6-MlwxLPd_9GmlPDPEgHzJP6ignjYTF4mciid_2KHv9foAtxXHYISjwC6gJUArFrB2hZxonSE8Q84b2v8cySPKhiwrU5C27P_hRBazIdWBt6qaLDsZmk2NSIT8uwu7EH7b5Lx-YyIvo3WwB1AdmxMqIrVqV8SEODK0kS1WbUvhrq4fIvDNAM&nis=12&uk=1760999960384&dct=1&suid=56932760437&ch=1)
+2025-10-20 22:39:21 - Adobe Firefly (https://firefly.adobe.com/generate/video?mv=search&mv=search&mv2=paidsearch&sdid=35SVBGHJ&ef_id=CjwKCAjwu9fHBhAWEiwAzGRC_49-2p6lU28oCcIsAqZudi-_3SIOCr6LgDNq08B4HW-LLf7bwjzWRRoC260QAvD_BwE:G:s&s_kwcid=AL!3085!3!752232415131!b!!g!!ia%20g%C3%A9n%C3%A9ration%20vid%C3%A9o!22560069536!178326699326&gad_source=1&gad_campaignid=22560069536&gclid=CjwKCAjwu9fHBhAWEiwAzGRC_49-2p6lU28oCcIsAqZudi-_3SIOCr6LgDNq08B4HW-LLf7bwjzWRRoC260QAvD_BwE)
+2025-10-20 17:13:45 - Toggle Macro Repeat | Azeron (https://forum.azeron.eu/index.php?threads/toggle-macro-repeat.1771/)
+2025-10-19 23:39:05 - ( ✦ ) Siyret - Roblox (https://www.roblox.com/users/4610960330/profile?friendshipSourceType=PlayerSearch)
+2025-10-19 23:38:48 - ( ✦ ) Replicant - Roblox (https://www.roblox.com/users/470115035/profile)
+2025-10-19 23:38:36 - ( ✦ ) People - Roblox (https://www.roblox.com/search/users?keyword=siyret999)
+2025-10-19 23:37:41 - Anime-Sama - Streaming et catalogage d'animes et scans. (data:text/html;base64,PGh0bWw+IDxoZWFkPiA8bWV0YSBjaGFyc2V0PSJVVEYtOCIgLz4gPGxpbmsgcmVsPSJpY29uIiB0eXBlPSJpbWFnZS94LWljb24iIGhyZWY9Imh0dHBzOi8vY2RuLnN0YXRpY2FsbHkuaW8vZ2gvQW5pbWUtU2FtYS9JTUcvaW1nL2F1dHJlcy9sb2dvX2ljb24ucG5nIiAvPiA8bWV0YSBuYW1lPSJ2aWV3cG9ydCIgY29udGVudD0id2lkdGg9ZGV2aWNlLXdpZHRoLCBpbml0aWFsLXNjYWxlPTEuMCIgLz4gPHRpdGxlPkFuaW1lLVNhbWEgLSBTdHJlYW1pbmcgZXQgY2F0YWxvZ2FnZSBkJ2FuaW1lcyBldCBzY2Fucy48L3RpdGxlPiA8c3R5bGU+IGJvZHkgeyBiYWNrZ3JvdW5kLWNvbG9yOiAjMTgxODE4OyBjb2xvcjogI2ZmZmZmZjsgZm9udC1mYW1pbHk6ICJMaWJyZSBGcmFua2xpbiIsIHNhbnMtc2VyaWY7IGRpc3BsYXk6IGZsZXg7IG1hcmdpbjogMjBweDsgZmxleC1kaXJlY3Rpb246IGNvbHVtbjsganVzdGlmeS1jb250ZW50OiBmbGV4LXN0YXJ0OyBhbGlnbi1pdGVtczogZmxleC1zdGFydDsgaGVpZ2h0OiAxMDB2aDsgfSAjY29weUJ1dHRvbiB7IGN1cnNvcjogcG9pbnRlcjsgYmFja2dyb3VuZC1jb2xvcjogIzJjMmMyYzsgcGFkZGluZzogMTBweCAyMHB4OyBib3JkZXI6IG5vbmU7IGJvcmRlci1yYWRpdXM6IDEwcHg7IGNvbG9yOiAjZmZmZmZmOyBmb250LWZhbWlseTogIkxpYnJlIEZyYW5rbGluIiwgc2Fucy1zZXJpZjsgZm9udC1zaXplOiAxNHB4OyB0cmFuc2l0aW9uOiBiYWNrZ3JvdW5kLWNvbG9yIDAuMTI1cyBlYXNlLCBjb2xvciAwLjEyNXMgZWFzZTsgfSAjY29weUJ1dHRvbjpob3ZlciB7IGJhY2tncm91bmQtY29sb3I6ICM3N2RkNzc7IGNvbG9yOiBibGFjazsgfSBoMSxoMixwIHsgbWFyZ2luOiAxMHB4IDNweDsgfSBhIHsgdGV4dC1kZWNvcmF0aW9uOiBub25lOyBjb2xvcjogaW5oZXJpdDsgfSBwIHsgZm9udC1zaXplOiAwLjlyZW07IG1hcmdpbi1ib3R0b206IDE1cHg7IH0gPC9zdHlsZT4gPC9oZWFkPiA8Ym9keT4gPGgyPkFuaW1lLVNhbWEgLSBTdHJlYW1pbmcgZXQgY2F0YWxvZ2FnZSBkJ2FuaW1lcyBldCBzY2Fucy48L2gyPiA8YSBocmVmPSJodHRwczovL2FuaW1lLXNhbWEuZnIvIj48cD5odHRwczovL2FuaW1lLXNhbWEuZnIvPC9wPjwvYT4gPGEgaHJlZj0iaHR0cHM6Ly9hbmltZS1zYW1hLmZyLyI+PGJ1dHRvbiBpZD0iY29weUJ1dHRvbiI+VmlzaXQgU2l0ZTwvYnV0dG9uPjwvYT4gPC9ib2R5PjwvaHRtbD4=)
+2025-10-19 23:37:41 - nokraf nokraf.com (data:text/html;base64,PGh0bWw+IDxoZWFkPiA8bWV0YSBjaGFyc2V0PSJVVEYtOCIgLz4gPGxpbmsgcmVsPSJpY29uIiB0eXBlPSJpbWFnZS94LWljb24iIGhyZWY9Imh0dHBzOi8vbm9rcmFmLmNvbS9mYXZpY29uLnBuZyIgLz4gPG1ldGEgbmFtZT0idmlld3BvcnQiIGNvbnRlbnQ9IndpZHRoPWRldmljZS13aWR0aCwgaW5pdGlhbC1zY2FsZT0xLjAiIC8+IDx0aXRsZT5ub2tyYWYgbm9rcmFmLmNvbTwvdGl0bGU+IDxzdHlsZT4gYm9keSB7IGJhY2tncm91bmQtY29sb3I6ICMxODE4MTg7IGNvbG9yOiAjZmZmZmZmOyBmb250LWZhbWlseTogIkxpYnJlIEZyYW5rbGluIiwgc2Fucy1zZXJpZjsgZGlzcGxheTogZmxleDsgbWFyZ2luOiAyMHB4OyBmbGV4LWRpcmVjdGlvbjogY29sdW1uOyBqdXN0aWZ5LWNvbnRlbnQ6IGZsZXgtc3RhcnQ7IGFsaWduLWl0ZW1zOiBmbGV4LXN0YXJ0OyBoZWlnaHQ6IDEwMHZoOyB9ICNjb3B5QnV0dG9uIHsgY3Vyc29yOiBwb2ludGVyOyBiYWNrZ3JvdW5kLWNvbG9yOiAjMmMyYzJjOyBwYWRkaW5nOiAxMHB4IDIwcHg7IGJvcmRlcjogbm9uZTsgYm9yZGVyLXJhZGl1czogMTBweDsgY29sb3I6ICNmZmZmZmY7IGZvbnQtZmFtaWx5OiAiTGlicmUgRnJhbmtsaW4iLCBzYW5zLXNlcmlmOyBmb250LXNpemU6IDE0cHg7IHRyYW5zaXRpb246IGJhY2tncm91bmQtY29sb3IgMC4xMjVzIGVhc2UsIGNvbG9yIDAuMTI1cyBlYXNlOyB9ICNjb3B5QnV0dG9uOmhvdmVyIHsgYmFja2dyb3VuZC1jb2xvcjogIzc3ZGQ3NzsgY29sb3I6IGJsYWNrOyB9IGgxLGgyLHAgeyBtYXJnaW46IDEwcHggM3B4OyB9IGEgeyB0ZXh0LWRlY29yYXRpb246IG5vbmU7IGNvbG9yOiBpbmhlcml0OyB9IHAgeyBmb250LXNpemU6IDAuOXJlbTsgbWFyZ2luLWJvdHRvbTogMTVweDsgfSA8L3N0eWxlPiA8L2hlYWQ+IDxib2R5PiA8aDI+bm9rcmFmIG5va3JhZi5jb208L2gyPiA8YSBocmVmPSJodHRwczovL25va3JhZi5jb20vIj48cD5odHRwczovL25va3JhZi5jb20vPC9wPjwvYT4gPGEgaHJlZj0iaHR0cHM6Ly9ub2tyYWYuY29tLyI+PGJ1dHRvbiBpZD0iY29weUJ1dHRvbiI+VmlzaXQgU2l0ZTwvYnV0dG9uPjwvYT4gPC9ib2R5PjwvaHRtbD4=)
+2025-10-19 23:37:41 - SwissTransfer - Envoi sécurisé et gratuit de gros fichiers (data:text/html;base64,PGh0bWw+IDxoZWFkPiA8bWV0YSBjaGFyc2V0PSJVVEYtOCIgLz4gPGxpbmsgcmVsPSJpY29uIiB0eXBlPSJpbWFnZS94LWljb24iIGhyZWY9Imh0dHBzOi8vd3d3LnN3aXNzdHJhbnNmZXIuY29tL2Fzc2V0cy9pbWFnZXMvZmF2aWNvbi0zMngzMi5wbmciIC8+IDxtZXRhIG5hbWU9InZpZXdwb3J0IiBjb250ZW50PSJ3aWR0aD1kZXZpY2Utd2lkdGgsIGluaXRpYWwtc2NhbGU9MS4wIiAvPiA8dGl0bGU+U3dpc3NUcmFuc2ZlciAtIEVudm9pIHPDqWN1cmlzw6kgZXQgZ3JhdHVpdCBkZSBncm9zIGZpY2hpZXJzPC90aXRsZT4gPHN0eWxlPiBib2R5IHsgYmFja2dyb3VuZC1jb2xvcjogIzE4MTgxODsgY29sb3I6ICNmZmZmZmY7IGZvbnQtZmFtaWx5OiAiTGlicmUgRnJhbmtsaW4iLCBzYW5zLXNlcmlmOyBkaXNwbGF5OiBmbGV4OyBtYXJnaW46IDIwcHg7IGZsZXgtZGlyZWN0aW9uOiBjb2x1bW47IGp1c3RpZnktY29udGVudDogZmxleC1zdGFydDsgYWxpZ24taXRlbXM6IGZsZXgtc3RhcnQ7IGhlaWdodDogMTAwdmg7IH0gI2NvcHlCdXR0b24geyBjdXJzb3I6IHBvaW50ZXI7IGJhY2tncm91bmQtY29sb3I6ICMyYzJjMmM7IHBhZGRpbmc6IDEwcHggMjBweDsgYm9yZGVyOiBub25lOyBib3JkZXItcmFkaXVzOiAxMHB4OyBjb2xvcjogI2ZmZmZmZjsgZm9udC1mYW1pbHk6ICJMaWJyZSBGcmFua2xpbiIsIHNhbnMtc2VyaWY7IGZvbnQtc2l6ZTogMTRweDsgdHJhbnNpdGlvbjogYmFja2dyb3VuZC1jb2xvciAwLjEyNXMgZWFzZSwgY29sb3IgMC4xMjVzIGVhc2U7IH0gI2NvcHlCdXR0b246aG92ZXIgeyBiYWNrZ3JvdW5kLWNvbG9yOiAjNzdkZDc3OyBjb2xvcjogYmxhY2s7IH0gaDEsaDIscCB7IG1hcmdpbjogMTBweCAzcHg7IH0gYSB7IHRleHQtZGVjb3JhdGlvbjogbm9uZTsgY29sb3I6IGluaGVyaXQ7IH0gcCB7IGZvbnQtc2l6ZTogMC45cmVtOyBtYXJnaW4tYm90dG9tOiAxNXB4OyB9IDwvc3R5bGU+IDwvaGVhZD4gPGJvZHk+IDxoMj5Td2lzc1RyYW5zZmVyIC0gRW52b2kgc8OpY3VyaXPDqSBldCBncmF0dWl0IGRlIGdyb3MgZmljaGllcnM8L2gyPiA8YSBocmVmPSJodHRwczovL3d3dy5zd2lzc3RyYW5zZmVyLmNvbS9mci1mciI+PHA+aHR0cHM6Ly93d3cuc3dpc3N0cmFuc2Zlci5jb20vZnItZnI8L3A+PC9hPiA8YSBocmVmPSJodHRwczovL3d3dy5zd2lzc3RyYW5zZmVyLmNvbS9mci1mciI+PGJ1dHRvbiBpZD0iY29weUJ1dHRvbiI+VmlzaXQgU2l0ZTwvYnV0dG9uPjwvYT4gPC9ib2R5PjwvaHRtbD4=)
+2025-10-19 23:37:41 - Netflix (data:text/html;base64,PGh0bWw+IDxoZWFkPiA8bWV0YSBjaGFyc2V0PSJVVEYtOCIgLz4gPGxpbmsgcmVsPSJpY29uIiB0eXBlPSJpbWFnZS94LWljb24iIGhyZWY9Imh0dHBzOi8vYXNzZXRzLm5mbHhleHQuY29tL2ZmZS9zaXRldWkvY29tbW9uL2ljb25zL25maWNvbjIwMTYuaWNvIiAvPiA8bWV0YSBuYW1lPSJ2aWV3cG9ydCIgY29udGVudD0id2lkdGg9ZGV2aWNlLXdpZHRoLCBpbml0aWFsLXNjYWxlPTEuMCIgLz4gPHRpdGxlPk5ldGZsaXg8L3RpdGxlPiA8c3R5bGU+IGJvZHkgeyBiYWNrZ3JvdW5kLWNvbG9yOiAjMTgxODE4OyBjb2xvcjogI2ZmZmZmZjsgZm9udC1mYW1pbHk6ICJMaWJyZSBGcmFua2xpbiIsIHNhbnMtc2VyaWY7IGRpc3BsYXk6IGZsZXg7IG1hcmdpbjogMjBweDsgZmxleC1kaXJlY3Rpb246IGNvbHVtbjsganVzdGlmeS1jb250ZW50OiBmbGV4LXN0YXJ0OyBhbGlnbi1pdGVtczogZmxleC1zdGFydDsgaGVpZ2h0OiAxMDB2aDsgfSAjY29weUJ1dHRvbiB7IGN1cnNvcjogcG9pbnRlcjsgYmFja2dyb3VuZC1jb2xvcjogIzJjMmMyYzsgcGFkZGluZzogMTBweCAyMHB4OyBib3JkZXI6IG5vbmU7IGJvcmRlci1yYWRpdXM6IDEwcHg7IGNvbG9yOiAjZmZmZmZmOyBmb250LWZhbWlseTogIkxpYnJlIEZyYW5rbGluIiwgc2Fucy1zZXJpZjsgZm9udC1zaXplOiAxNHB4OyB0cmFuc2l0aW9uOiBiYWNrZ3JvdW5kLWNvbG9yIDAuMTI1cyBlYXNlLCBjb2xvciAwLjEyNXMgZWFzZTsgfSAjY29weUJ1dHRvbjpob3ZlciB7IGJhY2tncm91bmQtY29sb3I6ICM3N2RkNzc7IGNvbG9yOiBibGFjazsgfSBoMSxoMixwIHsgbWFyZ2luOiAxMHB4IDNweDsgfSBhIHsgdGV4dC1kZWNvcmF0aW9uOiBub25lOyBjb2xvcjogaW5oZXJpdDsgfSBwIHsgZm9udC1zaXplOiAwLjlyZW07IG1hcmdpbi1ib3R0b206IDE1cHg7IH0gPC9zdHlsZT4gPC9oZWFkPiA8Ym9keT4gPGgyPk5ldGZsaXg8L2gyPiA8YSBocmVmPSJodHRwczovL3d3dy5uZXRmbGl4LmNvbS9icm93c2UiPjxwPmh0dHBzOi8vd3d3Lm5ldGZsaXguY29tL2Jyb3dzZTwvcD48L2E+IDxhIGhyZWY9Imh0dHBzOi8vd3d3Lm5ldGZsaXguY29tL2Jyb3dzZSI+PGJ1dHRvbiBpZD0iY29weUJ1dHRvbiI+VmlzaXQgU2l0ZTwvYnV0dG9uPjwvYT4gPC9ib2R5PjwvaHRtbD4=)
+2025-10-19 23:37:41 - Amazon Sign-In (data:text/html;base64,PGh0bWw+IDxoZWFkPiA8bWV0YSBjaGFyc2V0PSJVVEYtOCIgLz4gPGxpbmsgcmVsPSJpY29uIiB0eXBlPSJpbWFnZS94LWljb24iIGhyZWY9Imh0dHBzOi8vd3d3LmFtYXpvbi5mci9mYXZpY29uLmljbyIgLz4gPG1ldGEgbmFtZT0idmlld3BvcnQiIGNvbnRlbnQ9IndpZHRoPWRldmljZS13aWR0aCwgaW5pdGlhbC1zY2FsZT0xLjAiIC8+IDx0aXRsZT5BbWF6b24gU2lnbi1JbjwvdGl0bGU+IDxzdHlsZT4gYm9keSB7IGJhY2tncm91bmQtY29sb3I6ICMxODE4MTg7IGNvbG9yOiAjZmZmZmZmOyBmb250LWZhbWlseTogIkxpYnJlIEZyYW5rbGluIiwgc2Fucy1zZXJpZjsgZGlzcGxheTogZmxleDsgbWFyZ2luOiAyMHB4OyBmbGV4LWRpcmVjdGlvbjogY29sdW1uOyBqdXN0aWZ5LWNvbnRlbnQ6IGZsZXgtc3RhcnQ7IGFsaWduLWl0ZW1zOiBmbGV4LXN0YXJ0OyBoZWlnaHQ6IDEwMHZoOyB9ICNjb3B5QnV0dG9uIHsgY3Vyc29yOiBwb2ludGVyOyBiYWNrZ3JvdW5kLWNvbG9yOiAjMmMyYzJjOyBwYWRkaW5nOiAxMHB4IDIwcHg7IGJvcmRlcjogbm9uZTsgYm9yZGVyLXJhZGl1czogMTBweDsgY29sb3I6ICNmZmZmZmY7IGZvbnQtZmFtaWx5OiAiTGlicmUgRnJhbmtsaW4iLCBzYW5zLXNlcmlmOyBmb250LXNpemU6IDE0cHg7IHRyYW5zaXRpb246IGJhY2tncm91bmQtY29sb3IgMC4xMjVzIGVhc2UsIGNvbG9yIDAuMTI1cyBlYXNlOyB9ICNjb3B5QnV0dG9uOmhvdmVyIHsgYmFja2dyb3VuZC1jb2xvcjogIzc3ZGQ3NzsgY29sb3I6IGJsYWNrOyB9IGgxLGgyLHAgeyBtYXJnaW46IDEwcHggM3B4OyB9IGEgeyB0ZXh0LWRlY29yYXRpb246IG5vbmU7IGNvbG9yOiBpbmhlcml0OyB9IHAgeyBmb250LXNpemU6IDAuOXJlbTsgbWFyZ2luLWJvdHRvbTogMTVweDsgfSA8L3N0eWxlPiA8L2hlYWQ+IDxib2R5PiA8aDI+QW1hem9uIFNpZ24tSW48L2gyPiA8YSBocmVmPSJodHRwczovL3d3dy5hbWF6b24uZnIvYXAvc2lnbmluIj48cD5odHRwczovL3d3dy5hbWF6b24uZnIvYXAvc2lnbmluPC9wPjwvYT4gPGEgaHJlZj0iaHR0cHM6Ly93d3cuYW1hem9uLmZyL2FwL3NpZ25pbiI+PGJ1dHRvbiBpZD0iY29weUJ1dHRvbiI+VmlzaXQgU2l0ZTwvYnV0dG9uPjwvYT4gPC9ib2R5PjwvaHRtbD4=)
+2025-10-19 23:19:33 - Chrome Web Store - Extensions (https://chromewebstore.google.com/category/extensions?utm_source=ext_sidebar&hl=fr)
+2025-10-19 23:18:55 - Netflix (https://www.netflix.com/browse)
+2025-10-19 23:18:55 - Netflix (https://www.netflix.com/fr/login?serverState=%7B%22realm%22%3A%22growth%22%2C%22name%22%3A%22MEMBER_HOME%22%2C%22clcsSessionId%22%3A%224b53c9c0-2d9d-408b-afcb-890b3396734b%22%2C%22sessionContext%22%3A%7B%22session-breadcrumbs%22%3A%7B%22funnel_name%22%3A%22loginWeb%22%7D%7D%7D)
+2025-10-19 23:18:34 - Netflix (https://www.netflix.com/fr/login?serverState=%7B%22realm%22%3A%22growth%22%2C%22name%22%3A%22LOGIN%22%2C%22clcsSessionId%22%3A%224b53c9c0-2d9d-408b-afcb-890b3396734b%22%2C%22sessionContext%22%3A%7B%22session-breadcrumbs%22%3A%7B%22funnel_name%22%3A%22loginWeb%22%7D%7D%7D)
+2025-10-19 23:18:33 - Netflix (https://www.netflix.com/fr/login)
+2025-10-19 23:18:30 - Netflix France - Regardez des séries en ligne, Regardez des films en ligne (https://www.netflix.com/fr/)
+2025-10-19 23:18:28 - netlifx - Recherche Google (https://www.google.com/search?q=netlifx&rlz=1C1FKPE_frFR1184&oq=netlifx&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTISCAEQLhhDGMcBGNEDGIAEGIoFMgwIAhAAGEMYgAQYigUyDwgDEAAYChiDARixAxiABDIHCAQQABiABDIMCAUQABgUGIcCGIAEMgcIBhAAGIAEMg8IBxAAGAoYgwEYsQMYgAQyBwgIEAAYgATSAQgxMDMwajBqN6gCALACAA&sourceid=chrome&ie=UTF-8)
+2025-10-19 23:18:23 - Amazon Sign-In (https://www.amazon.fr/ap/signin)
+2025-10-19 23:17:07 - Amazon Sign-In (https://www.amazon.fr/ap/signin/261-7646954-9991567)
+2025-10-19 23:16:58 - Amazon Sign-In (https://www.primevideo.com/gp/video/signup/ref_=dvm_MLP_fr_Join_1)
+2025-10-19 23:16:58 - Amazon Sign-In (https://www.primevideo.com/auth-redirect/ref=dvah_auth_redirect?returnUrl=https:%2F%2Fwww.primevideo.com%2Fsignup%2Fref%3Ddvm_MLP_fr_Join_1)
+2025-10-19 23:16:58 - Amazon Sign-In (https://www.amazon.fr/ap/signin?openid.pape.max_auth_age=0&openid.return_to=https%3A%2F%2Feu.primevideo.com%2Fauth%2Freturn%2Fref%3Dav_auth_ap%3F_t%3D1sgx9AEle-ddNkhbTSpcJwHbvibL7xkz8r04Qwx9gPqLgQAAAAAQAAAABo9XFtcmF3AAAAAPgWC9WfHH8iB-olH_E9xQ%26location%3Dhttps%3A%2F%2Fwww.primevideo.com%2Fsignup%3Fref_%253Ddvm_MLP_fr_Join_1&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=amzn_prime_video_sso_fr&openid.mode=checkid_setup&countryCode=FR&siteState=260-1200248-0989450&language=en_US&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0)
+2025-10-19 23:16:53 - Welcome to Prime Video (https://www.primevideo.com/)
+2025-10-19 23:16:53 - Welcome to Prime Video (https://www.primevideo.com/offers/nonprimehomepage/ref=dv_web_force_root)
+2025-10-19 23:16:51 - prime video - Recherche Google (https://www.google.com/search?q=prime+video&rlz=1C1FKPE_frFR1184&oq=prime+video&gs_lcrp=EgZjaHJvbWUyDggAEEUYJxg5GIAEGIoFMg0IARAAGIMBGLEDGIAEMgcIAhAAGIAEMgwIAxAAGEMYgAQYigUyDQgEEAAYgwEYsQMYgAQyCggFEAAYsQMYgAQyCggGEAAYsQMYgAQyBggHEAUYQNIBCDMwNDdqMGo3qAIAsAIA&sourceid=chrome&ie=UTF-8)
+2025-10-19 23:16:40 - SwissTransfer - Envoi sécurisé et gratuit de gros fichiers (https://www.swisstransfer.com/fr-fr)
+2025-10-19 23:16:38 - swisstransfer - Recherche Google (https://www.google.com/search?q=swisstransfer&rlz=1C1FKPE_frFR1184&oq=swisstr&gs_lcrp=EgZjaHJvbWUqCggBEAAYsQMYgAQyBggAEEUYOTIKCAEQABixAxiABDIHCAIQABiABDIHCAMQABiABDIHCAQQABiABDIHCAUQABiABDIHCAYQABiABDIHCAcQABiABDIHCAgQABiABDIHCAkQABiABNIBCDM3NjZqMGo3qAIAsAIA&sourceid=chrome&ie=UTF-8)
+2025-10-19 23:16:27 - Anime-Sama - Streaming et catalogage d'animes et scans. (https://anime-sama.fr/)
+2025-10-19 23:16:25 - anime sama - Recherche Google (https://www.google.com/search?q=anime+sama&rlz=1C1FKPE_frFR1184&oq=anime+sama&gs_lcrp=EgZjaHJvbWUyDggAEEUYJxg5GIAEGIoFMhIIARAAGEMYgwEYsQMYgAQYigUyDAgCEAAYQxiABBiKBTIMCAMQABhDGIAEGIoFMgwIBBAAGEMYgAQYigUyDwgFEC4YQxixAxiABBiKBTIMCAYQABhDGIAEGIoFMgoIBxAAGLEDGIAEMgwICBAAGEMYgAQYigUyDAgJEAAYQxiABBiKBdIBCDEzOTFqMGo3qAIAsAIA&sourceid=chrome&ie=UTF-8)
+2025-10-19 23:16:18 - nokraf nokraf.com (https://nokraf.com/)
+2025-10-19 23:15:37 - Tab Keeper - Chrome Tab Manager & Sync Tool - Chrome Web Store (data:text/html;base64,PGh0bWw+IDxoZWFkPiA8bWV0YSBjaGFyc2V0PSJVVEYtOCIgLz4gPGxpbmsgcmVsPSJpY29uIiB0eXBlPSJpbWFnZS94LWljb24iIGhyZWY9Imh0dHBzOi8vc3NsLmdzdGF0aWMuY29tL2Nocm9tZS93ZWJzdG9yZS9pbWFnZXMvaWNvbl80OHB4LnBuZyIgLz4gPG1ldGEgbmFtZT0idmlld3BvcnQiIGNvbnRlbnQ9IndpZHRoPWRldmljZS13aWR0aCwgaW5pdGlhbC1zY2FsZT0xLjAiIC8+IDx0aXRsZT5UYWIgS2VlcGVyIC0gQ2hyb21lIFRhYiBNYW5hZ2VyICYgU3luYyBUb29sIC0gQ2hyb21lwqBXZWLCoFN0b3JlPC90aXRsZT4gPHN0eWxlPiBib2R5IHsgYmFja2dyb3VuZC1jb2xvcjogIzE4MTgxODsgY29sb3I6ICNmZmZmZmY7IGZvbnQtZmFtaWx5OiAiTGlicmUgRnJhbmtsaW4iLCBzYW5zLXNlcmlmOyBkaXNwbGF5OiBmbGV4OyBtYXJnaW46IDIwcHg7IGZsZXgtZGlyZWN0aW9uOiBjb2x1bW47IGp1c3RpZnktY29udGVudDogZmxleC1zdGFydDsgYWxpZ24taXRlbXM6IGZsZXgtc3RhcnQ7IGhlaWdodDogMTAwdmg7IH0gI2NvcHlCdXR0b24geyBjdXJzb3I6IHBvaW50ZXI7IGJhY2tncm91bmQtY29sb3I6ICMyYzJjMmM7IHBhZGRpbmc6IDEwcHggMjBweDsgYm9yZGVyOiBub25lOyBib3JkZXItcmFkaXVzOiAxMHB4OyBjb2xvcjogI2ZmZmZmZjsgZm9udC1mYW1pbHk6ICJMaWJyZSBGcmFua2xpbiIsIHNhbnMtc2VyaWY7IGZvbnQtc2l6ZTogMTRweDsgdHJhbnNpdGlvbjogYmFja2dyb3VuZC1jb2xvciAwLjEyNXMgZWFzZSwgY29sb3IgMC4xMjVzIGVhc2U7IH0gI2NvcHlCdXR0b246aG92ZXIgeyBiYWNrZ3JvdW5kLWNvbG9yOiAjNzdkZDc3OyBjb2xvcjogYmxhY2s7IH0gaDEsaDIscCB7IG1hcmdpbjogMTBweCAzcHg7IH0gYSB7IHRleHQtZGVjb3JhdGlvbjogbm9uZTsgY29sb3I6IGluaGVyaXQ7IH0gcCB7IGZvbnQtc2l6ZTogMC45cmVtOyBtYXJnaW4tYm90dG9tOiAxNXB4OyB9IDwvc3R5bGU+IDwvaGVhZD4gPGJvZHk+IDxoMj5UYWIgS2VlcGVyIC0gQ2hyb21lIFRhYiBNYW5hZ2VyICYgU3luYyBUb29sIC0gQ2hyb21lwqBXZWLCoFN0b3JlPC9oMj4gPGEgaHJlZj0iaHR0cHM6Ly9jaHJvbWV3ZWJzdG9yZS5nb29nbGUuY29tL2RldGFpbC90YWIta2VlcGVyLWNocm9tZS10YWItbWFuL2dwaWJnbmlvbW9ibmdvZHBuaWtoaGVpZmJsYnBiYmFoP2hsPWZyJnV0bV9zb3VyY2U9ZXh0X3NpZGViYXIiPjxwPmh0dHBzOi8vY2hyb21ld2Vic3RvcmUuZ29vZ2xlLmNvbS9kZXRhaWwvdGFiLWtlZXBlci1jaHJvbWUtdGFiLW1hbi9ncGliZ25pb21vYm5nb2RwbmlraGhlaWZibGJwYmJhaD9obD1mciZ1dG1fc291cmNlPWV4dF9zaWRlYmFyPC9wPjwvYT4gPGEgaHJlZj0iaHR0cHM6Ly9jaHJvbWV3ZWJzdG9yZS5nb29nbGUuY29tL2RldGFpbC90YWIta2VlcGVyLWNocm9tZS10YWItbWFuL2dwaWJnbmlvbW9ibmdvZHBuaWtoaGVpZmJsYnBiYmFoP2hsPWZyJnV0bV9zb3VyY2U9ZXh0X3NpZGViYXIiPjxidXR0b24gaWQ9ImNvcHlCdXR0b24iPlZpc2l0IFNpdGU8L2J1dHRvbj48L2E+IDwvYm9keT48L2h0bWw+)
+2025-10-19 23:13:35 - Tab Keeper - Chrome Tab Manager & Sync Tool - Chrome Web Store (https://chromewebstore.google.com/detail/tab-keeper-chrome-tab-man/gpibgniomobngodpnikhheifblbpbbah?hl=fr&utm_source=ext_sidebar)
+2025-10-19 23:10:23 - BloxFinder - Rejoignez n'importe qui sur Roblox - Chrome Web Store (https://chromewebstore.google.com/detail/bnpkdbbfehooennlcojneoimfjgekdgn)
+2025-10-19 23:10:23 - BloxFinder - Rejoignez n'importe qui sur Roblox - Chrome Web Store (https://chromewebstore.google.com/detail/bloxfinder-join-anyone-on/bnpkdbbfehooennlcojneoimfjgekdgn)
+2025-10-19 23:09:49 - BloxFinder - Rejoignez n'importe qui sur Roblox - Chrome Web Store (https://chromewebstore.google.com/detail/bloxfinder-rejoignez-nimp/bnpkdbbfehooennlcojneoimfjgekdgn?hl=fr&utm_source=ext_sidebar)
+2025-10-19 23:09:43 - Chrome Web Store - Extensions (https://accounts.google.com/ServiceLogin?passive=1209600&osid=1&continue=https://chromewebstore.google.com/category/extensions?utm_source%3Dext_sidebar%26hl%3Dfr&followup=https://chromewebstore.google.com/category/extensions?utm_source%3Dext_sidebar%26hl%3Dfr&hl=fr&authuser=0)
+2025-10-19 23:09:43 - Chrome Web Store - Extensions (https://chromewebstore.google.com/accounts/SetOSID?authuser=0&continue=https://chromewebstore.google.com/category/extensions?utm_source%3Dext_sidebar%26hl%3Dfr%26pli%3D1&osidt=ALWU2ctz7HnP0nErTQZYXQ9lEuiHmwDdTpjpz62f_DJUS0JcCvjnVfJlcbl9ARWDLWj87gs7kAx_lp7Hd-TKosauImwQtR6DP1Bhq6HVm6CJyGubUV8epJvsGchAyf1AbLpXngTksmRs2bB7dlJBBQsDQBPRprVFkzSEo_VEThq1TjpwsHuni043YPahgfFx-5x5hang2OBIidigwZwABDLLMwCysp6r7PLRHO8hrx1SAGHUxHknoOZqRgliO63rOhE7x36PFyFHRSkJxCo1fJOM1DkNtYIaI120lgTmxZBeyIHxCeDit6CH8RvPdFe83-rF3YBFXvA_21hEQTee4Tlrbfw9HVO75-uF_loV0S_fKIYKm26EiR3RmGeFLviNMsUcwhKkLu-EMHojP95qceqKdT8OKcV8SdMthCkobWdC0NVwKktfL7P0Zgg6cLaqK12mWyiQNQe7ZT9I69tQbINhN2ASnk54PgJOSppRuC7RUxq44jNLw6U&ifkv=AfYwgwXE9AVoIQ2Xv_ugYAoygM_vxn_iXuOkLOzEaXieS0nyJlX3yCvfaX2BxNcZYvgaFav5Z_uFcw)
+2025-10-19 23:09:43 - Chrome Web Store - Extensions (https://chromewebstore.google.com/category/extensions?utm_source=ext_sidebar&hl=fr&pli=1)
+2025-10-19 23:08:03 - Guide World Edit Partie 1 : Les Selections de Base - YouTube (https://www.youtube.com/watch?v=Vg6naRPkikc&themeRefresh=1)
+2025-10-19 23:08:01 - Guide World Edit Partie 1 : Les Selections de Base - YouTube (https://www.youtube.com/watch?v=Vg6naRPkikc)
+2025-10-19 23:07:47 - Les meilleurs jeux en ligne sur Silvergames.com (https://www.silvergames.com/en/)
+2025-10-19 23:07:29 - Twitch (https://www.twitch.tv/)
+2025-10-19 23:07:29 - YouTube (https://www.youtube.com/)
+2025-10-19 23:07:29 - Gmail (https://mail.google.com/mail/u/0/)
+2025-10-19 22:01:11 - Help on your suspended X account (https://help.twitter.com/managing-your-account/suspended-twitter-accounts)
+2025-10-19 22:01:11 - Help on your suspended X account (https://help.x.com/managing-your-account/suspended-twitter-accounts)
+2025-10-19 22:01:11 - Help on your suspended X account (https://help.x.com/en/managing-your-account/suspended-twitter-accounts)
+2025-10-19 22:01:11 - Help on your suspended X account (https://help.x.com/en/managing-your-account/suspended-x-accounts)
+2025-10-19 20:46:16 - Mon histoire (https://docs.google.com/document/d/19Lh1zqY9Oyq4K0xVqn45FX6F_kMKk7Z6-muJtXj-A2Y/edit?usp=sharing)
+
+
+
+His Microsoft Edge Browser History:
+
+2025-09-10 10:28:15 - Search Results for | Linkvertise (https://linkvertise.com/1335490/high-fps-with-bloxstrap)
+2025-09-10 10:28:10 - Search Results for | Linkvertise (https://linkvertise.com/search/fastflag/)
+2025-09-10 10:28:10 - Linkvertise | The Search Engine for exclusive Content! (https://linkvertise.com/search/fastflag)
+2025-08-16 03:31:24 - (1211) Discord | @competitive player (https://discord.com/channels/@me/1405001781435564214)
+2025-08-16 03:31:23 - (1211) Discord | @Roberto Santino nom rp (https://discord.com/channels/@me/1400666766966915173)
+2025-08-16 03:31:22 - (1211) Discord | @XeLa (https://discord.com/channels/@me/1342946489692852325)
+2025-08-16 03:31:20 - (1211) Discord | Friends (https://discord.com/channels/@me)
+2025-08-16 03:31:18 - Discord (https://discord.com/app)
+2025-08-16 03:30:58 - Discord (https://discord.com/login)
+2025-08-16 03:30:52 - Discord - Des groupes de discussion et du fun (https://discordapp.com/)
+2025-08-16 03:30:52 - Discord - Des groupes de discussion et du fun (https://discord.com/)
+2025-08-16 03:08:48 - ( ✦ ) Home - Roblox (https://www.roblox.com/home)
+2025-08-16 03:08:42 - yt - Recherche (https://www.bing.com/search?pglt=2339&q=yt&cvid=8eda60595c614e2aad829009b1588591&gs_lcrp=EgRlZGdlKgYIABBFGDkyBggAEEUYOTIGCAEQABhAMgYIAhAAGEAyBggDEAAYQDIGCAQQABhAMgYIBRAAGEAyBggGEAAYQDIGCAcQABhAMgYICBAAGEDSAQc5MTZqMGoxqAIAsAIA&FORM=ANNTA1&PC=NMTS&ntref=1)
+2025-08-16 02:09:18 - (23) Le plus grand scandale de triche de l'esport - YouTube (https://www.youtube.com/watch?v=NMxc1NtZhBE)
+2025-08-16 01:55:27 - (23) J'ai Essayé de gagner de l'Argent en pariant sur l'Actualité - YouTube (https://www.youtube.com/watch?v=conpQhM32Kg)
+2025-08-16 01:55:27 - (23) YouTube (https://www.youtube.com/)
+2025-08-16 01:55:19 - (23) YouTube (https://accounts.google.com/CheckCookie?continue=https://www.youtube.com/signin?action_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Dfr%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252F&service=youtube&hl=fr&checkedDomains=youtube&checkConnection=youtube:67&pstMsg=1&flowName=GlifWebSignIn&ifkv=AdBytiOSm_uoeGczjpVmLmpezkm71ddVkBUriD0hz7oz0PLLeSaLwc-FgrdnIndx1Kmu31zmOMGywA&chtml=LoginDoneHtml&gidl=EgIIAA)
+2025-08-16 01:55:19 - (23) YouTube (https://accounts.youtube.com/accounts/SetSID?ssdc=1&sidt=ALWU2cvx8gT1iyGJfUKqrUJM1j8Raer0EV3yMetkRoaWJ1Oct0N8/IewJKEiwUruQHX/ObjSei8CVP4f/iLFAyA7csYRdPk/8lSqb4S5xC5ME8IGZgLVMqF9O/2w1JUOHiMWQgsd3dV0eeCPLoi7vLw2t6lPFoJ7Yr39SRsEuHWaJ3gQjfH/T36OvzQJ0nis1xKDPpK0tWc5SJsoZZBM3W/uX2AKgCWu0Ebe8AUqB9K2eOfCbhZtL3mf/NfB9F4EDR1WsQCwCvMEgHVKqWpFu/NH7Kpn1laJDqhg4NlA1jzTGtySiV9ss1X5b6NjGF4t1y7M27ZLXJtGfe7z04t/tDXEg79X6c9bpcEO8JurVKpsPtVFr2kbQO6rnl02K22D/nbAIQhmv%2BtJoe7PHFS687A2DibnM%2BHpmQXPMjvaJoHiJZYVlDBFuVFErX0wmvFMMpAwBK%2BIGXupM4qhmq66SCY7D0b9%2BQGQtWQ%2BtSAl4QBBzm%2Bd4XYNEv/QeylQKEawy2fJkuvORR9wkAB4pj5HKFYVGWFuz9kvKmVrQqWrjcyi3%2BuZ70y54vrpcglxYDi/WtYKlQkstJUT1qsZZlTTVrM3rZ/6tnJlEj28Umg7vSjnOy3pTAu3IZTvSeQMrYur2zvufn1qDJM0NRHnc1rb1peKy2UyCng%2B5nV1BWwLOkXVbwl05O8XtNhEJbAOb9irrAT2vjORp9vl2PQOIDz9OsXVWKc%2Bo82mbol3TnRtf45j/dGSx5oOghBY/BtV8a7XfhkJlermR3EdP8KGoNsEwBymmPYr3GjsDVLa1g4c1STC9xG1xra7t%2BpjT1fPW4fQhGiBl1BvPIQBZR%2Bc9U0bqjl5YgEp9EXTgub93lR26tDa0XFFWZ99xcnGVUNXzXH6c2QDQLZqYTvBoq2l%2B5kmbHTapgLLT2a8vMfQ1RWgQoHZhoNSog2EWhEpHYs8qDyjmwoVG5hQDfxPOPiA2BW8WBmgq0bsyJi1q5B2x22TEPHEru1oPyGVJkX8XqxutR4eX3hgzMIR%2Bbt223sBdeWvsgJOzhvLzDI%2B5taIckHu93L%2BdYMbhweLMBGtRyh/ULsKxKSiB0CnlxtemsbWZ0PdCIKrPq02kpcczIv2dqjmy43FUdzgSBX2bM6McsoAVPd7EOOUIfLQ7f0dMRZnGd%2BfI%2BrMJxX6haqJPrxGL7IJbdjWVKof97H933r6nukm1uIwIM8%2BEPQhOM9Vjt4iJUFEXr6EcVxmGo/NFyEmLyTTbXXOMs7aOfwf%2BPHr/lKA1SF/SfsVJfigdf0XArRVBQmoqbd3Uv5360HmkiEAdqqAU4DzHoIzoQya0tSBdusH4tD6/cIcbOkLb9NOrsDFpjG7swtD53mfxja6xYpEpBvYNq51tdyq3ZlXJZmrRDnMdeyfS2yHgh4x8BcwW/m2zCrjoBHNyTH5GACvOJFk4Wa7kqfrdMbbKCZU2neOWKQwtGAre07/3DI94yAjr9vWVVwiPCiVdeJri%2B2eW3ios8mg2vTHJffHdg/RWoVXLoUF/ryl2HNCxNU%2BF5vgB92dU%2Bpj5OrhMpTVMFLiy2FVVkRQGopa5LiqZVZL3JNsw0yiLe1az%2BkYRg7IMT3h8shAEj3oIrU3UBp1LWlw4uqSSRA0Mvu1UbzAPSY4ghejbquRZayO4lqyArC3MM3TIaOSWAj1GCU7H9MlyjwWNzcNVcX6JNpNsgmFlz4fGLvdDfXM3%2BQwMtTRrpJTxUbVguzNi51WV8L95JsEImFY4tGN9THHjbnBWUIMI3kAW0CAEA/toucGkwpZGu0YdjIh0QQk/zdtMmEEIcurL9KBz04Mge3QboY8uhLXrvh9mZ2%2BA2PdgS0dF4A/32J%2BL8P%2BKyRCPIvzB%2BXzkrsF1Ir/YptdqHV0idUlgClVxopHepaBx3lqNbm3Tgk7qlLvqPJA8RK9p7zjhIr3pHx3e5JZfKhAvcydXciqh7mFl6KVLdirs4l2Jetxo4V0HliOwgFxD2clFocatOeM/3YDSy/vLNudkOq2of/24Z1O3yBe2AHDhGXg5bDy2JvILUNmJPhw9muKdGUJdTj4e%2BQiImOF9dC7TJ%2BUzA4omeBLcrZEdLKBjZH2ENZBuJQ/cYdA/VO1mydWkLoxRO%2B5vJMWSIjLe5U/zQoJK2Jbp9FJOqHAo85iCiFi8G6RW5%2B2ZNxFg1MyivpaqeBBNScoQ%2BmaJzHMjDjlQoq/d0NqRIvM2jbrmDQlYVdB%2B1CNexn6mpc7M3n6JvHMyNJR%2BwDmPdKlej1GJTJ0S4rCZnnXZyYHILZXgII9HIdZXmbGRBKChcVtc%2Bl0IX7JzKVjX6m0W9V1QBXXSlzq25vxBDG5DNJSShJ4Po4Ea5eXZ7Cl9zAitDkRZdtvaRM8d5l9076CyotQmWo2g2jXP6mgFfSnSWW7iTKtsszYXr5Hr%2BhLghsc%2Blifphpx2pp10UmkQzHlAORWWQhDAAmZoPU0ns11BN2/rr9dcUAhTiVPUoEQqQ3vj2TdD50ZeJFPz2%2BCFjGRJvCnO/F5NMD1yTy77Km3JbLZFGMNNCDKo09lpmAQh2zJvjzZZhhNc5EgGTH4Pr6U7IwB21K5STgdxtZ68xQVbBn%2BySwKtkKpa/KxnhCNYoFeFjLygPVBHrWNJK0cztWBjFEuAyBRDA%3D%3D&continue=https://www.youtube.com/signin?action_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Dfr%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252F&tcc=1&dbus=FR)
+2025-08-16 01:55:19 - (23) YouTube (https://accounts.google.fr/accounts/SetSID?ssdc=1&sidt=ALWU2csQFun78PGyA5C0xpqcs2kfryfwGgPtBVksLCztLcO5YfShuhgowDevmiUwWIWNRVq/B0Fl9ATFN2v12g0WlNNYnDn%2BhyOmTg2dxjDTh5YxU/NeBHXVRr7IOs2XG4srI%2B/2FNFQaO7UC1qkRXoWLA0mu/v7Vtmf3M1Uh/1XU92UMqAIqWA293P%2B6vzTIH9lRFcW3r6i5ZdscAWSplyv8wXIhX4dsx/zLpRKKhh2o6FswxII1YkQ5GdcLDAwS8kfUOQGv%2BSTTnS8KXo8kxUw8XGlmuLq/Eoj80C/w33BPf4OqrQk0Tf6wwO7J4a8nBZm57P9Zj6o15EWlAfXaXrWiY637JRuoKYQnVjLgBgqTCX7ae8vERYDmZubp7nSUWanvvoskE/z0xcUw2bb%2B6KYNYdcMgkW6FXLPY5SBIjHpocVm0NQe7jmALYWQdb/ufWYji2psT%2BPrWFEeHq28o8Y8aM4mieIvzQCfnZjcCo1GyIg62EakbGuG0Arv1X64HsThHc6RheiFC49yNSgPNk4q54114SOjDFDdBFBWN03bxFh5wm57LmrtwZb18kOBhn0E5CV/IOzmCnO7wCPz0ft7M0112KxmG5WTNCEHEk8iRvf8AzFBxs0f6wbObtDtXwlAwq5%2B6izNzIObXTqE0QV4PiiureRChMfO55rAlsjv5Y3chZL/ql24o28uLIPcOjZgNW%2BDPrgCcvZXzwpr/vHvTxQ8YgltLcKnG3SQnXCVVFv/l2gJuUJlGQszqAu7AHrte2A1dpL1k6RncfTFyXvWRQu%2Ba5b0XgIFsALVwYYjGcNsMliO430BJtm7m2apYe%2BihJ51ZWhV0nIoUpbSSD7Oicj7KFqHZ21rxZpnD8n5bXSqXTwP%2BNDvEZHZDM4Avd1O5xuMuEpgIjRQerikodKM6rcyQitNXJdERYEHaMmlrEOKIjTpu8AycoYWxLbawyOus3ycebYKteD3Qv2OzotSuz6UH33SylL2XJC5GkW/9t9i0L2iSMY9A7RMumBvJ9Uexbu6cAnmdvzIBlH4h31T%2BpQLcxbeh%2Bs32RUSeOnbaWwk9wyZJKHgpmOHN3nZpRladFZyKF7xuTmM5Eg9GzzTsb8B/22Pur6mPq7mw17KYpcBi0P7GnzNZruHFP0lQLiX6BHKam6TjSOz0DStYcCQfJ0uX0hA1y3fhK/ta9tdcMhPLA8j6WtM26YWei5UOiPRUhcoxJaQ%2Bv8d0XmlRq55hr4ggU%2BuIzJYzHUSYJGhffEmSmU1Oc5yV6JsmDTvh6JlYWrpfcR/vhUgVEuW6WcA89cD8MUNoaASyCDVdkG0TWTx%2BP6hW5poqACqbsM7XRkSdNehRLaSO4XrQUeVbl3jhdrcOl1q3fpLsNv9YgcInwaH2rVpyi3w3vtimI1z8wkjWz2znLS3ZKvqkTXryh0ZIuEsi%2BivOLX%2BpwzkAZ63l6D7UAtV4LdEBk0%2Bjuy3zwavzvWIGVvcfUYcF4tvGTci9HjuZNBQFZkKIURlHh3YTJGK2rykXZ7rWn/N/R0b%2Bsau1i4FIvnaH%2BX6nz/cJo3d1eftrMf0C437hEdi8hn4M8l0o6du82HAd2ayC02cTr8x6mbEgIYmP2HXt/m1DrWOQAV/GBzEvz66wSyv0e1q/LOOwIOa7NULfwkxBHwP807aoWaapvZt4fwHMIEjiuKSJa/cHX5kPyHPV0EH0FGi4W1EK4s5LHPyZ66wpWqhBJB8ZgXhomapGUvfvP8iM3kg7rJMH55CXQgAOSw4LFlvdkHwy3kh4PMKnxkDm0PtjCXK2ved45JhfBcurWey8g%2BTj%2BfAnzHB3MgWsyWrhNmpWEjfsKYO8obgHrhKfMqr01p4O5QFttQbF6Ftc2RoWnkpbeClCc1KQ9aK7lU%2BcrUATYelK3W8o7frdYa7MgTKV2GA8/d1xxx1r6/TNMkPM7DjlIdL/E5FEmrMw4Ez%2BdN63q/AurDUbxOK2UBQp65MsBuWsCFyt1A%2BnTpdN1IepdRbHPLmlZYhvPA3dzs3JkfN6t8x5t8Pov9H0XsQVny1dpjTeipYCOTj7stDEWy99ouXsSZZesENCQOHPLiwK0gSdopqkRneYxnaMvI7/erYcenqA9RLRId7tSLH23pWz4lEHMAdEqfo74zV1KVIiHHmAKM2YGyWcrh3wF2rB4xpX7h6JZdnFLmEqEgEct5aqxfiU%2BhlRxSMjG5nN8TPfeBUuKdsIPvcGCZ96sMIrEseqg9VUHZpuEtidu%2BkveVW8GBQx7EnEJ87rsSHVzbDu6RtpCHW4qIyCKKCY3066iLRPgPH1FrxWuFM%2B8pR8qBMgGH3dlfULSaTwhsUZmLen70hYaVdkcTrOgkaY9VN3lgt1XwAgaVVG1jif2xA04wQt1NSI1ohD6to7UdNKxUqC425YvdkH/vhDG/KoYJ9AKQYp/phdHqU8th85rCNXpOC816kS3iSsRHhxeH8tGeyKePMcnP9WE5xddjE0WnFyHRyoyk7Xfr7LgLya56OX9a42cyS5dPVrRK9nro/UzeZ5Q3bnfUIrtd4iXKBslujm7gtjDQPdaxIvilZxK39zTgpcdxFwyy3s96gK2V3iP4AFyLSxqxF8ttN0au%2BG4bP3k8gY9i48p6eBVjGJpfNARvfl0PZ%2B6yLLk0Lw%3D%3D&continue=https://www.youtube.com/signin?action_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Dfr%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252F&tcc=1)
+2025-08-16 01:55:19 - (23) YouTube (https://www.youtube.com/signin?action_handle_signin=true&app=desktop&hl=fr&next=https://www.youtube.com/)
+2025-08-16 01:55:16 - YouTube (https://accounts.google.com/v3/signin/speedbump/passkeyenrollment?TL=ALgCv6yb1_cEM8j4aJmZJLmPbBzPF-8UiZ3eNPUEF5WtWp-n8lgR-kyNZi08kkv9&checkConnection=youtube%3A67&checkedDomains=youtube&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Dfr%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252F&dsh=S806901554%3A1755309307544163&ec=65620&flowEntry=ServiceLogin&flowName=GlifWebSignIn&hl=fr&ifkv=AdBytiOSm_uoeGczjpVmLmpezkm71ddVkBUriD0hz7oz0PLLeSaLwc-FgrdnIndx1Kmu31zmOMGywA&pstMsg=1&service=youtube)
+2025-08-16 01:55:12 - YouTube (https://accounts.google.com/v3/signin/challenge/pwd?TL=ALgCv6yb1_cEM8j4aJmZJLmPbBzPF-8UiZ3eNPUEF5WtWp-n8lgR-kyNZi08kkv9&checkConnection=youtube%3A67&checkedDomains=youtube&cid=2&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Dfr%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252F&dsh=S806901554%3A1755309307544163&ec=65620&flowEntry=ServiceLogin&flowName=GlifWebSignIn&hl=fr&ifkv=AdBytiOSm_uoeGczjpVmLmpezkm71ddVkBUriD0hz7oz0PLLeSaLwc-FgrdnIndx1Kmu31zmOMGywA&pstMsg=1&service=youtube)
+2025-08-16 01:55:08 - YouTube (https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Dfr%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252F&hl=fr&ec=65620)
+2025-08-16 01:55:08 - YouTube (https://accounts.google.com/InteractiveLogin?continue=https://www.youtube.com/signin?action_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Dfr%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252F&ec=65620&hl=fr&passive=true&service=youtube&uilel=3&ifkv=AdBytiMXCoULESo339roEh2ozTt-4hDFhEniUynKF6B5gtVu0VkrcC_QRCgenoxJVZO0elfnp7ylNg)
+2025-08-16 01:55:08 - YouTube (https://accounts.google.com/v3/signin/identifier?continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Dfr%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252F&ec=65620&hl=fr&ifkv=AdBytiOSm_uoeGczjpVmLmpezkm71ddVkBUriD0hz7oz0PLLeSaLwc-FgrdnIndx1Kmu31zmOMGywA&passive=true&service=youtube&uilel=3&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S806901554%3A1755309307544163)
+2025-08-16 01:55:02 - yt - Recherche (https://www.bing.com/search?pglt=2339&q=yt&cvid=8eda60595c614e2aad829009b1588591&gs_lcrp=EgRlZGdlKgYIABBFGDkyBggAEEUYOTIGCAEQABhAMgYIAhAAGEAyBggDEAAYQDIGCAQQABhAMgYIBRAAGEAyBggGEAAYQDIGCAcQABhAMgYICBAAGEDSAQc5MTZqMGoxqAIAsAIA&FORM=ANNTA1&PC=NMTS)
+2025-08-16 01:55:02 -  (https://www.bing.com/ck/a?!&&p=671760b735257ea1e141d730570dee6e2413463c3e2384b9244abca9b239f8eaJmltdHM9MTc1NTIxNjAwMA&ptn=3&ver=2&hsh=4&fclid=3375a146-f589-6e16-09eb-b70ff4626fa3&psq=yt&u=a1aHR0cHM6Ly93d3cueW91dHViZS5jb20v&ntb=1)
+2025-08-16 01:23:15 - ( ✦ ) DarlaDarling - Roblox (https://www.roblox.com/users/120039711/profile#!#about)
+2025-08-16 01:23:15 - ( ✦ ) DarlaDarling - Roblox (https://www.roblox.com/users/120039711/profile#about)
+2025-08-16 01:23:03 - ( ✦ ) DarlaDarling - Roblox (https://www.roblox.com/users/120039711/profile)
+2025-08-15 23:39:08 - Oracle VM VirtualBox - Downloads | Oracle Technology Network | Oracle (https://www.oracle.com/virtualization/technologies/vm/downloads/virtualbox-downloads.html)
+2025-08-15 23:39:08 - virtualbox download - Recherche (https://www.bing.com/search?qs=OS&pq=virtual+box+&sk=CSYN1&sc=16-12&pglt=2339&q=virtualbox+download&cvid=f5d2a15bd5324331853daa33073196a0&gs_lcrp=EgRlZGdlKgYIARAAGEAyBggAEEUYOTIGCAEQABhAMgYIAhAAGEAyBggDEAAYQDIGCAQQABhAMgYIBRAAGEAyBggGEAAYQDIGCAcQABhAMgYICBAAGEDSAQg5MzgxajBqMagCALACAA&FORM=ANNTA1&PC=NMTS)
+2025-08-15 23:39:08 -  (https://www.bing.com/ck/a?!&&p=b4a9024a7f9f9f88d1023bbc8df7843773a1012745fd47788d758e3683aa4494JmltdHM9MTc1NTIxNjAwMA&ptn=3&ver=2&hsh=4&fclid=3375a146-f589-6e16-09eb-b70ff4626fa3&psq=virtualbox+download&u=a1aHR0cHM6Ly93d3cub3JhY2xlLmNvbS92aXJ0dWFsaXphdGlvbi90ZWNobm9sb2dpZXMvdm0vZG93bmxvYWRzL3ZpcnR1YWxib3gtZG93bmxvYWRzLmh0bWw&ntb=1)
+2025-08-15 23:37:57 - Downloads – Oracle VirtualBox (https://www.virtualbox.org/wiki/Downloads)
+2025-08-15 23:37:57 -  (https://www.bing.com/ck/a?!&&p=36de250ccaa3c96edb2679d33a11b68d599928a26b0d58c1fff99cc884970570JmltdHM9MTc1NTIxNjAwMA&ptn=3&ver=2&hsh=4&fclid=3375a146-f589-6e16-09eb-b70ff4626fa3&psq=virtualbox+download&u=a1aHR0cHM6Ly93d3cudmlydHVhbGJveC5vcmcvd2lraS9Eb3dubG9hZHM&ntb=1)
+2025-08-15 23:02:29 - ( ✦ ) Blade Ball - Roblox (https://www.roblox.com/games/13772394625/Blade-Ball)
+2025-08-15 23:02:28 - Blade Ball - Roblox (https://www.roblox.com/games/13772394625/null?gameSetTypeId=100000003&homePageSessionInfo=1c7dad31-5a88-47bc-983a-5cb2ec282305&isAd=false&numberOfLoadedTiles=177&page=homePage&placeId=13772394625&position=1&sortPos=3&universeId=4777817887)
+2025-08-15 23:02:28 - Blade Ball - Roblox (https://www.roblox.com/games/13772394625/Blade-Ball?gameSetTypeId=100000003&homePageSessionInfo=1c7dad31-5a88-47bc-983a-5cb2ec282305&isAd=false&numberOfLoadedTiles=177&page=homePage&placeId=13772394625&position=1&sortPos=3&universeId=4777817887)
+2025-08-15 23:00:54 - trksyln - TGM Gaming Macro (TGMacro) Installed (https://trksyln.net/projects/TGM-Gaming-Macro-4/installed)
+2025-08-15 23:00:52 - Find out more about TGM Gaming Macro | SourceForge.net (https://sourceforge.net/projects/tmacro/postdownload)
+2025-08-15 23:00:34 - Download TGM Gaming Macro (https://sourceforge.net/projects/tmacro/files/latest/download)
+2025-08-15 23:00:30 - TGM Gaming Macro download | SourceForge.net (https://sourceforge.net/projects/tmacro/)
+2025-08-15 23:00:30 - tgm macro download - Recherche (https://www.bing.com/search?qs=LT&pq=tgm+macro+dow&sk=CSYN1&sc=15-13&pglt=2339&q=tgm+macro+download&cvid=98ba3ab102d34d49814b757c62c23fcc&gs_lcrp=EgRlZGdlKgcIABAAGPkHMgcIABAAGPkHMgYIARBFGDkyBggCEAAYQDIGCAMQABhAMgYIBBAAGEAyBggFEAAYQDIGCAYQABhAMgYIBxAAGEAyBggIEAAYQNIBCDM5OTFqMGoxqAIAsAIA&FORM=ANNTA1&PC=NMTS)
+2025-08-15 23:00:30 -  (https://www.bing.com/ck/a?!&&p=05955630afb3d9840ef5f2db4819125a4c80e419aa4759db865bda9a0dda6548JmltdHM9MTc1NTIxNjAwMA&ptn=3&ver=2&hsh=4&fclid=3375a146-f589-6e16-09eb-b70ff4626fa3&psq=tgm+macro+download&u=a1aHR0cHM6Ly9zb3VyY2Vmb3JnZS5uZXQvcHJvamVjdHMvdG1hY3JvLw&ntb=1)
+2025-08-15 23:00:18 - ( ✦ ) Home - Roblox (https://www.roblox.com/fr/?nl=true)
+2025-08-15 22:59:40 - Connexion à Roblox (http://roblox.com/home)
+2025-08-15 22:59:40 - Connexion à Roblox (https://roblox.com/home)
+2025-08-15 22:59:40 - Connexion à Roblox (https://www.roblox.com/fr/Login)
+2025-07-11 05:29:31 - Prévisions météo pour Saint-Aubin-d'Aubigné, Bretagne | MSN Météo (https://www.msn.com/fr-fr/meteo/previsions/in-Saint-Aubin-d'Aubign%C3%A9,Bretagne?loc=eyJsIjoiU2FpbnQtQXViaW4tZCdBdWJpZ27DqSIsInIiOiJCcmV0YWduZSIsImMiOiJGcmFuY2UiLCJpIjoiRlIiLCJnIjoiZnItZnIiLCJ4IjoiLTEuNjYwODA4NDQ0MDIzMTMyMyIsInkiOiI0OC4yNzI4MTE4ODk2NDg0NCJ9&weadegreetype=C&ocid=winp2fp&cvid=68700c0fba734fd590117fe73bfc338c&content=AQICard_wxaqi)
+2025-07-11 05:29:30 - Prévisions météo pour Saint-Aubin-d'Aubigné, Bretagne | MSN Météo (https://www.msn.com/fr-fr/meteo/previsions/in-Saint-Aubin-d'Aubign%C3%A9,Bretagne?loc=eyJsIjoiU2FpbnQtQXViaW4tZCdBdWJpZ27DqSIsInIiOiJCcmV0YWduZSIsImMiOiJGcmFuY2UiLCJpIjoiRlIiLCJnIjoiZnItZnIiLCJ4IjotMS42NjA4MDg0NDQwMjMxMzIzLCJ5Ijo0OC4yNzI4MTE4ODk2NDg0NH0%3D&weadegreetype=C&ocid=winp2fp&cvid=68700c0fba734fd590117fe73bfc338c&content=AQICard_wxaqi&ei=12)
+2025-06-24 01:08:55 - Prévisions météo pour Rennes, Brittany | MSN Météo (https://www.msn.com/fr-fr/meteo/previsions/in-Rennes,Brittany?loc=eyJsIjoiUmVubmVzIiwiciI6IkJyaXR0YW55IiwiYyI6IkZyYW5jZSIsImkiOiJGUiIsImciOiJmci1mciIsIngiOiItMS42ODAxIiwieSI6IjQ4LjExMTkifQ%3D%3D&weadegreetype=C&ocid=winp2fp&cvid=6859af5329aa4e45b1da2fbc5892457a&content=TeaserRainStatistics_wxnwtsstrs)
+2025-06-24 01:08:55 - Prévisions météo pour Rennes, Brittany | MSN Météo (https://www.msn.com/fr-fr/meteo/previsions/in-Rennes,Brittany?loc=eyJsIjoiUmVubmVzIiwiciI6IkJyaXR0YW55IiwiYyI6IkZyYW5jZSIsImkiOiJGUiIsImciOiJmci1mciIsIngiOi0xLjY4MDEsInkiOjQ4LjExMTl9&weadegreetype=C&ocid=winp2fp&cvid=6859af5329aa4e45b1da2fbc5892457a&content=TeaserRainStatistics_wxnwtsstrs)
+
+╔═══╦═══════════════════════╦═══╦════════════════════════════════════════╦═════╗
+║░░░║        BANKING        ║ + ║░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░║ ITA ║  
+╚═══╩═══════════════════════╩═══╩════════════════════════════════════════╩═════╝
+
+Mastercard ............. ending in 1555 (start with 5424 - Expires Novemeber 2026)
+Paypal ................. harry.duchemindelorge@gmail.com
+
+╔═══╦═══════════════════════╦═══╦════════════════════════════════════════╦═════╗
+║░░░║       SHIT POST       ║ + ║░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░║ ITA ║  
+╚═══╩═══════════════════════╩═══╩════════════════════════════════════════╩═════╝
+
+https://ibb.co/bM00LkpR
+https://ibb.co/mrbYDJdD
+https://ibb.co/nNhwssxM
+https://ibb.co/v67SXbm1
+https://ibb.co/Txtkk6yr
+https://ibb.co/5m3RrWZ
+https://ibb.co/0j1LcQYF
+https://ibb.co/6R51F6Np
+https://ibb.co/Z6MJQt63
+https://ibb.co/M5kXmgRW
+https://ibb.co/Mxsnf8Sj
+https://ibb.co/1GJHwxPS
+https://ibb.co/v67SXbm1
+https://ibb.co/9L3mVP7
+https://ibb.co/QF6T9r60
+https://ibb.co/b5ttXVLv
+https://ibb.co/0VsGxhsf
+https://ibb.co/whjYFqv2
+https://ibb.co/KpY3f2kd
+https://ibb.co/dqmNZXM
+https://ibb.co/7xSYD2cL
+https://ibb.co/Gf5YhTjc
+https://ibb.co/pj1CZY7k
+https://ibb.co/DgQBKSnF
+https://ibb.co/RkV6XPhH
+https://ibb.co/S4GM1kj7
+https://ibb.co/21X8F7fZ
+https://ibb.co/mr7gpDjd
+https://ibb.co/rGJT5zmJ
+https://ibb.co/chRpc5YV
+https://ibb.co/5b9DKzY
+https://ibb.co/WWk8LkRj
+https://ibb.co/tTJ1bq16
+https://ibb.co/kV5SFXYr
+https://ibb.co/HpRYJWg0
+https://ibb.co/kp3V7QQ
+https://ibb.co/cK5Yz1J1
+https://ibb.co/39yr6hR0
+
+
+GGS FOR BRO LOL ☠️☠️
+
+The nigga had his current girl take nudes and videos of provocative shit and she was forced to send it to him on Telegram
+I hope the nigga fucking dies for his sick actions
+
+https://ibb.co/RGxCDjVL
+
+╔═══╦═══════════════════════╦═══╦════════════════════════════════════════╦═════╗
+║░░░║ Girls He Cheated With ║ + ║░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░║ ITA ║  
+╚═══╩═══════════════════════╩═══╩════════════════════════════════════════╩═════╝
+
+Discord Usernames of the girls he cheated with:
+
+Victim 1: wixvid
+Victim 2: rdenjoyer
+Victim 3: therealmisamisaa
+Victim 4: 4decay.
+Victim 5: nana_brkl
+
+There were some more but I'rm unable to get their usernames.
+
+╔═══╦═══════════════════════╦═══╦════════════════════════════════════════╦═════╗
+║░░░║        The End        ║ + ║░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░║ ITA ║  
+╚═══╩═══════════════════════╩═══╩════════════════════════════════════════╩═════╝
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣴⠔⠁⣠⡾⠃⢐⡩⠐⡊⣵⡻⣏⢿⡹⢯⡝⣯⣛⢿⡽⣫⢻⢯⣿⡹⢯⢿⣿⣽⠀⠙⢦⡀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⣠⠞⠀⣠⡾⡿⢁⣴⢟⡴⣋⣼⣳⡝⣮⢮⡝⣧⠏⣶⢹⣎⡿⣵⢫⢷⡹⣿⣭⣛⣦⣳⣷⣄⠀⢵⡄⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⣠⣾⠇⢀⣼⢯⡽⣵⡻⣝⢮⡳⣝⣾⣳⠽⣎⢷⡹⣎⢷⣎⠷⣮⡝⣷⢫⡞⣵⢫⣷⣯⣶⣙⡞⣿⣦⠈⠹⡀⠀⠀⠀
+⠀⠀⠀⠀⠀⣴⠟⠁⢀⣾⣿⣹⢾⣝⡳⣝⣮⢷⣽⣷⣫⠿⡽⣎⢷⣏⣾⣿⡝⣶⡹⢾⣏⢾⡱⣏⢿⣞⡽⣻⢾⣵⣯⣷⡀⢳⠀⠀⠀
+⠀⠀⠀⠀⡐⠁⠀⢀⣾⡿⢶⣻⡾⣭⣟⡼⣮⠟⢹⣷⢫⡿⣽⢎⡿⣞⡾⢹⣟⢶⡹⣏⣟⢮⡳⣝⠾⣿⡜⣧⢻⢮⢷⣻⢷⣸⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⢀⣾⣿⢻⡽⣯⢿⡵⣻⢞⡵⢀⣾⢞⡯⣽⡞⣭⢿⣽⠇⢹⣯⢻⡷⣭⣟⡮⢷⣭⢻⣽⣿⢾⡽⣾⢷⣻⢿⣏⠀⠀⠀
+⠀⠀⠀⠀⠀⡜⣼⡿⣭⢿⣹⢯⣷⡿⠕⠉⠀⠀⣿⢞⡽⢧⠿⣜⣯⡿⠃⢫⣯⢷⡟⣞⣿⢼⡳⣎⠷⣾⣏⢾⡹⣞⣳⢯⣿⣿⠀⠀⠀       
+⠀⠀⠀⠀⣰⣿⡿⣽⣏⢾⣽⣿⢿⣿⣿⣶⣄⠀⠘⣯⡻⣭⣛⢷⠟⠀⠀⠀⢻⡾⣝⣾⣻⢮⢷⣭⢻⡼⣛⣮⣷⢿⣟⢿⣳⡿⢤⡀⠀                    Doxxed by Ryzen.
+⠀⠀⢀⠜⢹⣿⣽⣳⢯⣿⡿⠉⣲⣿⣿⡟⣿⡆⠀⠙⣿⣶⣭⢿⠀⢀⡤⠀⠀⣿⣣⣿⡽⣏⡾⣎⢷⣹⢯⡷⣏⡿⣞⢯⡷⡇⠘⣟⣧
+⠀⢠⠎⠀⣼⣟⡾⣽⣿⣿⡇⠀⣿⡿⣟⣿⡿⠀⠀⠀⠈⠉⠙⠛⠂⣾⣿⣿⣿⣾⣿⢧⡿⣽⢺⡽⣧⢻⣯⢷⡿⣹⣞⣻⡼⡇⠀⠘⣾		        Discord: alisten_krazer
+⢠⠃⠀⣰⣟⣾⣽⣳⣟⡏⠻⠀⠙⠿⠿⠄⠀⠀⠀⠀⠀⠀⠀⠀⢀⣿⣿⣿⣏⣿⢻⣿⣻⣽⣳⢏⣷⣻⣞⣯⣽⣳⣭⢷⣻⡇⠀⠀⠱
+⡎⠀⢰⣿⣹⡞⣷⢯⣾⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⣿⡹⣻⣿⣿⠀⣿⣿⣾⡽⣟⡾⣵⣻⡼⡶⣏⡾⢧⣳⢿⠀⠀⠀
+⣇⢠⣿⡷⠉⠟⠛⠻⢾⣇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠳⠯⣘⠋⠀⠛⠋⠀⠐⠾⣿⣳⢯⡷⣿⡽⣹⣏⢷⣻⠇⡀⠀
+⠻⣿⡟⠀⠀⡔⠛⠒⠒⠺⠷⣤⠀⠀⠀⠐⠀⠀⢀⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠘⡤⠈⠈⣻⡟⠉⣿⣳⣟⣳⡞⣿⡄⠙⠓⠄
+⠀⠈⠳⣀⡜⠀⠀⣠⣤⣤⡴⢺⡀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠀⠀⢀⣀⠀⠀⢀⡀⠀⠀⠚⠿⠒⣺⡏⠀⣼⢿⡽⣯⡷⣽⢯⡇⠀⠀⠀
+⠀⠀⠀⠈⢆⠀⣰⣿⢿⡽⡇⠀⣷⣄⠀⠀⠀⠀⠀⠀⠀⠀⠀⡔⠻⠄⢄⣠⡈⠉⢹⣦⣤⣴⣾⠏⠀⡔⠁⣼⡿⣹⣿⡞⣿⡇⠀⠀⠀
+⠀⠀⠀⠀⢸⠀⠹⣌⠛⣿⠷⠀⣿⠟⡷⢄⣀⠀⢀⢀⣀⣠⡜⠀⣰⣾⣟⣿⣻⠀⠐⣿⡽⠛⠁⢀⠞⠀⣸⣟⡷⣏⣷⣻⢷⣻⠀⠀⠀
+⠀⠀⠀⠀⢸⠀⠀⠈⠳⡀⠀⣰⣷⣤⣧⣤⣬⠍⠉⠉⠀⢺⠀⠠⣿⣳⣟⠾⠃⠀⠴⠋⠀⡠⠔⠁⠀⣠⣿⢾⣹⡽⢾⡽⣯⢿⡇⠀⠀
+⠀⠀⠀⠀⠸⠀⠀⠀⠀⠙⣶⠃⠈⣿⠿⠍⠀⠀⠈⢀⣠⣼⠀⠀⠛⠋⠁⠀⢠⡀⠐⠒⠉⠀⢀⣤⣾⣿⣽⣞⡷⠿⠯⣿⡽⣯⣷⠀⠀
+⠀⠀⠀⠀⡸⠀⠀⠀⠀⢠⠃⠀⠀⡇⠑⣒⡲⠖⠛⠉⠀⢸⠀⠀⢀⣀⣀⣀⣔⠳⣔⣤⠤⠖⠛⠉⠉⠀⣀⣀⣤⣤⣴⣿⢻⣷⣻⡆⠀
+⠀⠀⠀⠀⠃⠀⠀⠀⣠⠃⠀⠀⡔⠛⠋⢣⠀⠀⠀⠀⠀⣸⢀⠖⠉⠀⠀⠀⠉⠉⠉⠙⠀⣀⣤⣶⢾⣟⡿⣽⡯⣷⣻⣼⣻⢞⡷⣿⡀
+⠀⠀⠀⠀⠀⠀⢀⣾⠏⠀⢀⡎⠀⢀⡀⠈⡆⠀⠀⠀⢀⢿⠁⠀⠀⠀⠀⠀⠀⣀⣤⣶⢿⣻⢿⢮⡷⣞⡽⣞⣿⣵⣻⢶⢯⣻⣽⣳⣧
+⠀⠀⠀⠀⠀⠀⡹⠋⠀⠔⢹⠉⠈⠉⠚⣊⣅⠀⢀⣰⠃⠘⡄⠀⠀⠀⢀⡔⢿⣿⢿⣞⣯⣽⢻⣿⣞⡽⣞⡽⣻⡶⣏⡿⣏⣷⣳⢯⣟
+⠀⠀⠀⠀⠀⠊⠀⠀⠀⠀⠈⠀⠀⠀⠠⠁⠘⣤⡺⠃⠀⣠⢳⡀⠀⠀⠀⢇⠈⠙⢆⠹⣷⢯⣟⢾⣻⡾⣭⣻⢽⣻⣳⡽⣛⣮⢷⣻⣞
+⠀⠀⢀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⡀⠀⠀⢀⡜⠁⠀⠀⢫⠉⠳⢤⣄⠤⠘⣦⠀⠘⢷⣿⣻⣞⣯⢷⣻⢷⣯⣳⢯⣷⣹⣻⡼⣛⣦⡙
